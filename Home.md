@@ -11,7 +11,8 @@ An online compiler based on cloud computing for students, working professionals 
 5. Harshada Chaudhari
 
 # Presentations
-[Presentation 1](https://www2.slideshare.net/sanathgholap/online-compiler-using-cloud-computing)
+1. [Presentation 1](https://www2.slideshare.net/sanathgholap/online-compiler-using-cloud-computing)
+2. [Presentation 2](https://www2.slideshare.net/sanathgholap/deliverable-2-computer-science-project-i)
 
 # Test Cases
 
