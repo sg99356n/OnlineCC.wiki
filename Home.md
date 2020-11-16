@@ -17,7 +17,7 @@ An online compiler based on cloud computing for students, working professionals 
 # Test Cases
 
 # Tools and Technologies
-* Python (Flask)
+* Python(Flask)
 * HTML/CSS
 * MongoDB
 
