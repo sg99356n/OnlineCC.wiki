@@ -1,5 +1,5 @@
 # Welcome to the OnlineCC wiki!
-An online compiler based on cloud computing for students, working professionals and people collaborating in teams for quick and accurate compilation of codes with multiple coding languages support.
+An online compiler based on cloud computing for students, working professionals and people collaborating in teams for quick and accurate compilation of codes with multiple coding languages support, code saving feature in dedicated database for authenticated user.
 
 # Photos
 
