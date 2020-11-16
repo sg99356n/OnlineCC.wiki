@@ -20,8 +20,8 @@ An online compiler based on cloud computing for students, working professionals 
 # Sprint and Retrospective
 
 # Test Cases
-1. Login test case
-2. Registration test case
+1. Login test cases
+2. Registration test cases
 
 # Tools and Technologies
 * Google Cloud Platform
