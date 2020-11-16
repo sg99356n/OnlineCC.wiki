@@ -15,7 +15,7 @@ An online compiler based on cloud computing for students, working professionals 
 2. [Presentation 2](https://www2.slideshare.net/sanathgholap/deliverable-2-computer-science-project-i)
 
 # Technical Paper
-[Technical Paper]( https://www.academia.edu/44508066/ONLINE_COMPILER_USING_CLOUD_COMPUTING?source=swp_share)
+* [Technical Paper]( https://www.academia.edu/44508066/ONLINE_COMPILER_USING_CLOUD_COMPUTING?source=swp_share)
 
 # Sprint & Retrospective
 * [Sprint](https://miro.com/app/board/o9J_lenEqyw=/)
