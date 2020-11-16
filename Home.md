@@ -14,6 +14,9 @@ An online compiler based on cloud computing for students, working professionals 
 1. [Presentation 1](https://www2.slideshare.net/sanathgholap/online-compiler-using-cloud-computing)
 2. [Presentation 2](https://www2.slideshare.net/sanathgholap/deliverable-2-computer-science-project-i)
 
+# Technical Paper
+[Technical Paper]( https://www.academia.edu/44508066/ONLINE_COMPILER_USING_CLOUD_COMPUTING?source=swp_share)
+
 # Test Cases
 
 # Tools and Technologies
