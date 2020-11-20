@@ -4,11 +4,11 @@ An online compiler based on cloud computing for students, working professionals 
 # Photos
 
 # Team Members
-1. Tushar Rakholiya
-2. Anchal Singh
-3. Sanath Gholap
-4. Ramesh Kyasaram
-5. Harshada Chaudhari
+1. Tushar Rakholiya : tushar.m.rakholiya@pace.edu
+2. Anchal Singh : anchalsanjay.singh@pace.edu
+3. Sanath Gholap : sanathsadanand.gholap@pace.edu
+4. Ramesh Kyasaram : rameshtamanna.kyasaram@pace.edu
+5. Harshada Chaudhari : harshadaanil.chaudhari@pace.edu
 
 # Presentations
 * [Presentation 1](https://www2.slideshare.net/sanathgholap/online-compiler-using-cloud-computing)
