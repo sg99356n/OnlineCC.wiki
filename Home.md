@@ -27,9 +27,9 @@ An online compiler based on cloud computing for students, working professionals 
 
 # Tools and Technologies
 * Google Cloud Platform
-* Python(Flask)
-* HTML/CSS
-* MongoDB
+* Python(Flask) (Middleware Business Logic)
+* HTML/CSS (Front-end)
+* MongoDB (Database)
 
 # Communication
 * Zoom Meeting
