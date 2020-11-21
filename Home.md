@@ -25,10 +25,11 @@ An online compiler based on cloud computing for students, working professionals 
 
 # Acceptance Criteria
 `Semester I`
+* [Acceptance Criteria](https://drive.google.com/file/d/1P45D49Sw2sTnIerwdPxiQkVskVSxgByY/view?usp=sharing)
 
 # User Stories
 `Semester I`
-[User Stories](https://drive.google.com/file/d/1Zo3e2i8mK4Xrov7Ka2JhXHWb9g5IwGvs/view?usp=sharing)
+* [User Stories](https://drive.google.com/file/d/1Zo3e2i8mK4Xrov7Ka2JhXHWb9g5IwGvs/view?usp=sharing)
 
 # Test Cases
 `Semester I`
