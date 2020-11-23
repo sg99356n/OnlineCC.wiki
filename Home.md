@@ -1,5 +1,5 @@
 # Welcome to the OnlineCC wiki!
-An online compiler based on cloud computing for students, working professionals and people collaborating in teams for quick and accurate compilation of codes with multiple coding languages support, code saving feature in dedicated database for authenticated user.
+An online compiler based on cloud computing for students, working professionals, and people collaborating in teams for a quick and accurate compilation of codes with multiple coding languages support, code saving feature in the dedicated database for an authenticated user.
 
 # Photos
 
@@ -11,7 +11,7 @@ An online compiler based on cloud computing for students, working professionals 
 5. Harshada Chaudhari : harshadaanil.chaudhari@pace.edu
 
 # Presentations
-``````````````````````````````````````````````````````Semester I`````````````````````````````````````````````````````````````````````
+`Semester I`
 * [Presentation 1](https://www2.slideshare.net/sanathgholap/online-compiler-using-cloud-computing)
 * [Presentation 2](https://www2.slideshare.net/sanathgholap/deliverable-2-computer-science-project-i)
 
