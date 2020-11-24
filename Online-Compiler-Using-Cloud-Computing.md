@@ -44,8 +44,7 @@ upload video link here
 
 # Test Cases
                                           Semester I
-1. Login test cases
-2. Registration test cases
+[Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
 # Burndown
 
