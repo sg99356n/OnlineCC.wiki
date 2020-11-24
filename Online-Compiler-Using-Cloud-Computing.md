@@ -60,6 +60,7 @@ upload video link here
 * MongoDB (Database)
 * Google Docs, Sheets
 * Git/GitHub
+* Rest API
 
 # Communication
 * Zoom 
