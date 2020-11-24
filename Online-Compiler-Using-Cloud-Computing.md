@@ -14,7 +14,7 @@ collaborating in teams for a quick and accurate compilation of codes with multip
 languages support, code saving feature in the dedicated database for an authenticated user.
 
 # Architecture and Design
-upload final tech paper here
+[Technical Paper](https://drive.google.com/file/d/1KYhxnsF_3xrChN41ENJkL-PWkQNY1l0I/view?usp=sharing)
 
 # User Manual
 upload user manual here
