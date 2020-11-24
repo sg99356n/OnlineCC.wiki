@@ -20,8 +20,8 @@ languages support, code saving feature in the dedicated database for an authenti
 upload user manual here
 # Presentation
                                           Semester I
-* [Presentation 1](https://www2.slideshare.net/sanathgholap/online-compiler-using-cloud-computing)
-* [Presentation 2](https://www2.slideshare.net/sanathgholap/deliverable-2-computer-science-project-i)
+* [Presentation 1](https://drive.google.com/file/d/1q4ViTHeQtvHRubjbvFNmmpi_g16eDaDq/view?usp=sharing)
+* [Presentation 2](https://drive.google.com/file/d/1f3hA_OCQJdX0jNtTht5pp-j4KJfSRbF_/view?usp=sharing)
 
 # Product Backlog
                                           Semester I
