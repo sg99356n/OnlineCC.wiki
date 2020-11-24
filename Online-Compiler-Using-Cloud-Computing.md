@@ -29,8 +29,10 @@ upload user manual here
 
 # Sprints & Retrospectives
                                           Semester I
-* [Sprint](https://miro.com/app/board/o9J_lenEqyw=/)
-* [Retrospective](https://miro.com/app/board/o9J_kgqGcPQ=/)
+* [Sprint 1](https://drive.google.com/file/d/16ir34C7L5PYI5TsfE8EU2IQ_ouEs40Mk/view?usp=sharing)
+* [Sprint 2](https://drive.google.com/file/d/1_sRlYyk8tO4Uf4BoV8lmK6V3FaE34f2E/view?usp=sharing)
+* [Sprint 3](https://drive.google.com/file/d/16_pxy-unN37uaWORUxfcW50ODEdgES3J/view?usp=sharing)
+* [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)
 
 # Project Demo
 upload video link here
