@@ -36,7 +36,7 @@ upload video link here
 
 # Acceptance Criteria
                                           Semester I
-* [Acceptance Criteria](https://drive.google.com/file/d/1P45D49Sw2sTnIerwdPxiQkVskVSxgByY/view?usp=sharing)
+* [Acceptance Criteria](https://drive.google.com/file/d/1XOYKbo4z1bnxn_xJJMXBQhd9JoSdbXg1/view?usp=sharing)
 
 # User Stories
                                           Semester I
