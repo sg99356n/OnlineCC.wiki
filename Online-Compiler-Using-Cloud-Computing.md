@@ -14,7 +14,7 @@ collaborating in teams for a quick and accurate compilation of codes with multip
 languages support, code saving feature in the dedicated database for an authenticated user.
 
 # Architecture and Design
-[Technical Paper](https://drive.google.com/file/d/1KYhxnsF_3xrChN41ENJkL-PWkQNY1l0I/view?usp=sharing)
+* [Technical Paper](https://drive.google.com/file/d/1KYhxnsF_3xrChN41ENJkL-PWkQNY1l0I/view?usp=sharing)
 
 # User Manual
 upload user manual here
@@ -44,7 +44,7 @@ upload video link here
 
 # Test Cases
                                           Semester I
-[Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
+* [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
 # Burndown
 
