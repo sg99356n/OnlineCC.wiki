@@ -25,8 +25,6 @@ upload user manual here
 
 # Product Backlog
                                           Semester I
-# Technical Paper
-* [Technical Paper]( https://www.academia.edu/44508066/ONLINE_COMPILER_USING_CLOUD_COMPUTING?source=swp_share)
 
 # Sprints & Retrospectives
                                           Semester I
