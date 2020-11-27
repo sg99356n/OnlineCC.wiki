@@ -47,7 +47,7 @@ upload user manual here
 * [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)
 
 # Project Demo
-[Project Demo](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
+* [Project Demo](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
 # Acceptance Criteria
                                           Semester I
@@ -61,9 +61,11 @@ upload user manual here
                                           Semester I
 * [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
-# Burndown
+# Burndown Chart
 
-[Source code](https://drive.google.com/drive/folders/1bHtTpsB_cqonQcy0j5fnbXa38-KTH2lj?usp=sharing)
+# Source Code
+
+* [Source code](https://drive.google.com/drive/folders/1bHtTpsB_cqonQcy0j5fnbXa38-KTH2lj?usp=sharing)
 
 # Programming Languages, Scripts and Tools
 * Google Cloud Platform
