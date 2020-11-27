@@ -7,9 +7,9 @@
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="400" height="400"/>
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="400" height="420"/>
-
+<p align="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="500" height="500"/>
-
+</p>
 
 # Team Members
 1. Tushar Rakholiya : tushar.m.rakholiya@pace.edu
