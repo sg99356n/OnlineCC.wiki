@@ -8,7 +8,7 @@
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="400" height="420"/>
 <p align="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="500" height="500"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="480" height="480"/>
 </p>
 
 # Team Members
