@@ -47,7 +47,7 @@ upload user manual here
 * [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)
 
 # Project Demo
-[Project Demo](https://drive.google.com/drive/u/0/folders/1v3qsTpzXPiMwXHFd-OFLczE1mhUVQ-dK)
+[Project Demo](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
 # Acceptance Criteria
                                           Semester I
