@@ -1,4 +1,5 @@
 # Photos
+![Anchal Singh : anchalsanjay.singh@pace.edu](file:///Users/anchalsingh/Desktop/MyPicture/anchals.JPG)
 
 # Team Members
 1. Tushar Rakholiya : tushar.m.rakholiya@pace.edu
