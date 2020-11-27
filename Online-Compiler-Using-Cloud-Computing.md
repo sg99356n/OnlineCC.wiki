@@ -2,14 +2,13 @@
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="400" height="400"/>
 
-
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Harshada.jpg" width="400" height="400"/>
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="400" height="400"/>
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="400" height="420"/>
 
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="400" height="420"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="500" height="500"/>
 
 
 # Team Members
