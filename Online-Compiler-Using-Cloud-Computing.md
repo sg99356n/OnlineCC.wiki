@@ -1,6 +1,6 @@
 # Photos
 
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="400" height="400"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" alt="Girl in a jacket" width="400" height="400"/>
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Harshada.jpg" width="400" height="400"/>
 
@@ -8,7 +8,7 @@
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="400" height="420"/>
 <p align="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="400" height="400"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="410" height="400"/>
 </p>
 
 # Team Members
