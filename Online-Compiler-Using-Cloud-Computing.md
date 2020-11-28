@@ -62,6 +62,7 @@ upload user manual here
 * [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
 # Burndown Chart
+* [Sprint 1 Burndown](https://docs.google.com/spreadsheets/d/1XVV6xRL5by535iAx5nobMTcbkw6AAKxX/edit#gid=1618568653)
 
 # Source Code
 
