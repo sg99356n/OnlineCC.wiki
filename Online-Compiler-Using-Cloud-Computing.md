@@ -63,10 +63,10 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
 # Burndown Chart
-* [Sprint Burndown 1](https://drive.google.com/drive/u/0/folders/1IVP907y5dtp5OY_o1zLzOP2Qng24zn6R)
-* [Sprint Burndown 2](https://drive.google.com/drive/u/0/folders/1IVP907y5dtp5OY_o1zLzOP2Qng24zn6R)
-* [Sprint Burndown 3](https://drive.google.com/drive/u/0/folders/1IVP907y5dtp5OY_o1zLzOP2Qng24zn6R)
-* [Sprint Burndown 4](https://drive.google.com/drive/u/0/folders/1IVP907y5dtp5OY_o1zLzOP2Qng24zn6R)
+* [Sprint Burndown 1](https://drive.google.com/file/d/13Um-ApGT0nQMWjNuTBU3lHb5KTTEboXh/view?usp=sharing)
+* [Sprint Burndown 2](https://drive.google.com/file/d/1oMaNp1PHWRAUr8HDlZknCWtukTb9Njf-/view?usp=sharing)
+* [Sprint Burndown 3](https://drive.google.com/file/d/14Vw-TShi-YHKyqCoMOuMaa56zb6n5E3s/view?usp=sharing)
+* [Sprint Burndown 4](https://drive.google.com/file/d/126p7jIabrdlRICuzXbwukUuJ3wYhX2UN/view?usp=sharing)
 
 # Source Code
 
