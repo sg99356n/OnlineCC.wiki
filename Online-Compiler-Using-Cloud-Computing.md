@@ -8,7 +8,7 @@
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="400" height="420"/>
 <p align="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="480" height="480"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="400" height="400"/>
 </p>
 
 # Team Members
@@ -28,7 +28,8 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Technical Paper](https://drive.google.com/file/d/1KYhxnsF_3xrChN41ENJkL-PWkQNY1l0I/view?usp=sharing)
 
 # User Manual
-upload user manual here
+* [User Manual](https://docs.google.com/document/d/1ycc7MXncVrQD2A5BzkWowBG4jRJzAipD4kDNkRMWBVY/edit?usp=sharing)
+
 # Presentation
                                           Semester I
 * [Presentation 1](https://docs.google.com/presentation/d/1q4ViTHeQtvHRubjbvFNmmpi_g16eDaDq/edit#slide=id.p6)
