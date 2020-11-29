@@ -1,3 +1,10 @@
+# OnlineCC - 2020 Capstone Project
+ PACE UNIVERSITY GRADUATE PROGRAM -  NEW YORK
+ 
+ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
+
+ PROJECT ADVISOR : PROF. HENRY WONG
+
 # Team Photos
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="400" height="400"/>
@@ -13,11 +20,13 @@
 
 
 # Team Members
+
 1. Tushar Rakholiya : tushar.m.rakholiya@pace.edu
 2. Anchal Singh : anchalsanjay.singh@pace.edu
 3. Sanath Gholap : sanathsadanand.gholap@pace.edu
 4. Ramesh Kyasaram : rameshtamanna.kyasaram@pace.edu
 5. Harshada Chaudhari : harshadaanil.chaudhari@pace.edu
+
 # Project Description 
                                   Welcome to the OnlineCC wiki!
 
