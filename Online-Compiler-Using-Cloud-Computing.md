@@ -1,4 +1,4 @@
-# Photos
+# Team Photos
 
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="400" height="400"/>
 
