@@ -7,25 +7,46 @@
 
 # Team Photos
 
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="400" height="400"/>
+<table border="0" cellspacing="0" cellpadding="0" role="table">
+<tbody>
+<tr>
+<td align="center" valign="center">
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="150"/>
+</br>
+Anchal Singh 
+<a href="mailto:as12008n@pace.edu">as12008n@pace.edu</a>
+</td>
+<td align="center" valign="center">
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Harshada.jpg" width="150"/>
+</br>
+Harshada Chaudhary 
+<a href="mailto:hc50187n@pace.edu">hc50187n@pace.edu</a>
+</td>
+<td align="center" valign="center">
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="180"/>
+</br>
+Sanath Gholap 
+<a href="mailto:sg99356n@pace.edu">sg99356n@pace.edu</a>
+</td>
+<td align="center" valign="center">
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="190"/>
+</br>
+Tushar Rakholiya 
+</br> 
+<a href="mailto:tr56058n@pace.edu">tr56058n@pace.edu</a>
+</td>
+<td align="center" valign="center">
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="160"/>
+</br>
+Ramesh Kyasaram 
+<a href="mailto:rk27713n@pace.edu">rk27713n@pace.edu</a>
+</td>
+</tr>
+</tbody>
+</table>
+<hr>
 
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Harshada.jpg" width="400" height="400"/>
-
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="400" height="400"/>
-
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="400" height="420"/>
-<p align="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="410" height="400"/>
-</p>
-
-
-# Team Members
-
-1. Tushar Rakholiya : tushar.m.rakholiya@pace.edu
-2. Anchal Singh : anchalsanjay.singh@pace.edu
-3. Sanath Gholap : sanathsadanand.gholap@pace.edu
-4. Ramesh Kyasaram : rameshtamanna.kyasaram@pace.edu
-5. Harshada Chaudhari : harshadaanil.chaudhari@pace.edu
+</hr>
 
 # Project Description 
                                   Welcome to the OnlineCC wiki!
@@ -46,6 +67,14 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Presentation 2](https://docs.google.com/presentation/d/1hfJx4XMHo3BClxT2KnSebzimxSghZOQl/edit#slide=id.p1)
 * [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
 
+                                          Semester II
+* [Presentation 1]
+
+# Product Personas
+* [Persona 1](https://drive.google.com/drive/folders/1Esth2C7ZopDFdpMj71ULlazxtt9Kcu5O)
+* [Persona 2](https://drive.google.com/drive/folders/1Esth2C7ZopDFdpMj71ULlazxtt9Kcu5O)
+* [Persona 3](https://drive.google.com/drive/folders/1Esth2C7ZopDFdpMj71ULlazxtt9Kcu5O)
+
 # Product Backlog
                                           Semester I
 * [Product Backlog](https://drive.google.com/file/d/19glnYkKq2sYP3kIB7lRpUO7B-GN39DFS/view?usp=sharing)
@@ -56,6 +85,9 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Sprint 2](https://drive.google.com/file/d/1_sRlYyk8tO4Uf4BoV8lmK6V3FaE34f2E/view?usp=sharing)
 * [Sprint 3](https://drive.google.com/file/d/16_pxy-unN37uaWORUxfcW50ODEdgES3J/view?usp=sharing)
 * [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)
+
+                                          Semester II
+* [Sprint 5]()
 
 # Project Demo
 * [Project Demo](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
