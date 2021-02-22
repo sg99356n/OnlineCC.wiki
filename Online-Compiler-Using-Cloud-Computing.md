@@ -41,6 +41,13 @@ Tushar Rakholiya
 Ramesh Kyasaram 
 <a href="mailto:rk27713n@pace.edu">rk27713n@pace.edu</a>
 </td>
+<td align="center" valign="center">
+<img src="" width="160"/>
+<br>
+Brandon Mercado
+</br>
+<a href="mailto:brandon.c.mercado@pace.edu">brandon.c.mercado@pace.edu</a>
+</td>
 </tr>
 </tbody>
 </table>
