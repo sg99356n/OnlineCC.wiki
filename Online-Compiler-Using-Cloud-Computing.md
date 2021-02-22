@@ -3,38 +3,42 @@
  
  SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
- PROJECT ADVISOR : PROF. HENRY WONG
+ PROJECT ADVISOR: PROF. HENRY WONG
 
 # Team Photos
 
-<table border="0" cellspacing="0" cellpadding="0" role="table">
+<table border="1" cellspacing="0" cellpadding="0" role="table">
 <tbody>
 <tr>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="150"/>
-</br>
-Anchal Singh 
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="220"/>
+<br>
+Anchal Singh ("
 <a href="mailto:as12008n@pace.edu">as12008n@pace.edu</a>
+")"
 </td>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Harshada.jpg" width="150"/>
-</br>
-Harshada Chaudhary 
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Harshada.jpg" width="220"/>
+<br>
+Harshada Chaudhary ("
 <a href="mailto:hc50187n@pace.edu">hc50187n@pace.edu</a>
+")"
 </td>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="180"/>
-</br>
-Sanath Gholap 
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="220"/>
+<br>
+Sanath Gholap("
 <a href="mailto:sg99356n@pace.edu">sg99356n@pace.edu</a>
+")"
 </td>
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="190"/>
-</br>
-Tushar Rakholiya 
-</br> 
+<be>
+"Tushar Rakholiya ("
 <a href="mailto:tr56058n@pace.edu">tr56058n@pace.edu</a>
+")"
 </td>
+</tr>
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="140"/>
 </br>
@@ -69,12 +73,12 @@ languages support, code saving feature in the dedicated database for an authenti
 * [User Manual](https://docs.google.com/document/d/1ycc7MXncVrQD2A5BzkWowBG4jRJzAipD4kDNkRMWBVY/edit?usp=sharing)
 
 # Presentation
-                                          '''SemesterI'''
+                                          Semester I
 * [Presentation 1](https://docs.google.com/presentation/d/1q4ViTHeQtvHRubjbvFNmmpi_g16eDaDq/edit#slide=id.p6)
 * [Presentation 2](https://docs.google.com/presentation/d/1hfJx4XMHo3BClxT2KnSebzimxSghZOQl/edit#slide=id.p1)
 * [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
 
-                                        '''Semester II'''
+                                        Semester II
 * [Presentation 1]
 
 # Product Personas
