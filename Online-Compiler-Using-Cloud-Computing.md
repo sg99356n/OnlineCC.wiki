@@ -71,9 +71,9 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Presentation 1]
 
 # Product Personas
-* [Persona 1](https://drive.google.com/drive/folders/1Esth2C7ZopDFdpMj71ULlazxtt9Kcu5O)
-* [Persona 2](https://drive.google.com/drive/folders/1Esth2C7ZopDFdpMj71ULlazxtt9Kcu5O)
-* [Persona 3](https://drive.google.com/drive/folders/1Esth2C7ZopDFdpMj71ULlazxtt9Kcu5O)
+* [Persona 1](https://drive.google.com/file/d/1KGb06XyZ8yUub2d5_YtRX-8BYGo4lgjD/view?usp=sharing)
+* [Persona 2](https://drive.google.com/file/d/1uMiXhbsxHZJjrzOepjghUUmc_wLKPFTX/view?usp=sharing)
+* [Persona 3](https://drive.google.com/file/d/1C7Jw8lsI3XUo8h2IZx4r1ozixF-ertcp/view?usp=sharing)
 
 # Product Backlog
                                           Semester I
