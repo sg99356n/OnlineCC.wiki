@@ -36,13 +36,13 @@ Tushar Rakholiya
 <a href="mailto:tr56058n@pace.edu">tr56058n@pace.edu</a>
 </td>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="160"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="140"/>
 </br>
 Ramesh Kyasaram 
 <a href="mailto:rk27713n@pace.edu">rk27713n@pace.edu</a>
 </td>
 <td align="center" valign="center">
-<img src="" width="160"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Brandon%20Mercado.jpeg" width="110"/>
 <br>
 Brandon Mercado
 </br>
@@ -97,7 +97,9 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Sprint 5]()
 
 # Project Demo
-* [Project Demo](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
+
+* [Project Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
+* [Project Demo 2]
 
 # Acceptance Criteria
                                           Semester I
