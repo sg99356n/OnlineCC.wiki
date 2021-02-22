@@ -69,12 +69,12 @@ languages support, code saving feature in the dedicated database for an authenti
 * [User Manual](https://docs.google.com/document/d/1ycc7MXncVrQD2A5BzkWowBG4jRJzAipD4kDNkRMWBVY/edit?usp=sharing)
 
 # Presentation
-                                          Semester I
+                                          '''SemesterI'''
 * [Presentation 1](https://docs.google.com/presentation/d/1q4ViTHeQtvHRubjbvFNmmpi_g16eDaDq/edit#slide=id.p6)
 * [Presentation 2](https://docs.google.com/presentation/d/1hfJx4XMHo3BClxT2KnSebzimxSghZOQl/edit#slide=id.p1)
 * [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
 
-                                          Semester II
+                                        '''Semester II'''
 * [Presentation 1]
 
 # Product Personas
@@ -86,6 +86,9 @@ languages support, code saving feature in the dedicated database for an authenti
                                           Semester I
 * [Product Backlog](https://drive.google.com/file/d/19glnYkKq2sYP3kIB7lRpUO7B-GN39DFS/view?usp=sharing)
 
+                                        Semester II
+* [Product Backlog]
+
 # Sprints & Retrospectives
                                           Semester I
 * [Sprint 1](https://drive.google.com/file/d/16ir34C7L5PYI5TsfE8EU2IQ_ouEs40Mk/view?usp=sharing)
@@ -93,31 +96,46 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Sprint 3](https://drive.google.com/file/d/16_pxy-unN37uaWORUxfcW50ODEdgES3J/view?usp=sharing)
 * [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)
 
-                                          Semester II
+                                        Semester II
 * [Sprint 5]()
 
 # Project Demo
-
+                                          Semester I
 * [Project Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
+
+                                        Semester II
 * [Project Demo 2]
 
 # Acceptance Criteria
                                           Semester I
 * [Acceptance Criteria](https://drive.google.com/file/d/1XOYKbo4z1bnxn_xJJMXBQhd9JoSdbXg1/view?usp=sharing)
 
+                                        Semester II
+* [Acceptance Criteria]
+
 # User Stories
                                           Semester I
 * [User Stories](https://drive.google.com/file/d/1Zo3e2i8mK4Xrov7Ka2JhXHWb9g5IwGvs/view?usp=sharing)
+
+                                        Semester II
+* [User Stories]
 
 # Test Cases
                                           Semester I
 * [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
+                                        Semester II
+* [Test Cases]
+
 # Burndown Chart
+                                          Semester I
 * [Sprint Burndown 1](https://drive.google.com/file/d/13Um-ApGT0nQMWjNuTBU3lHb5KTTEboXh/view?usp=sharing)
 * [Sprint Burndown 2](https://drive.google.com/file/d/1oMaNp1PHWRAUr8HDlZknCWtukTb9Njf-/view?usp=sharing)
 * [Sprint Burndown 3](https://drive.google.com/file/d/14Vw-TShi-YHKyqCoMOuMaa56zb6n5E3s/view?usp=sharing)
 * [Sprint Burndown 4](https://drive.google.com/file/d/126p7jIabrdlRICuzXbwukUuJ3wYhX2UN/view?usp=sharing)
+
+                                        Semester II
+* [Sprint Burndown 1]
 
 # Source Code
 
