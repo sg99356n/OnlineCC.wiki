@@ -30,7 +30,7 @@ Sanath Gholap
 </td>
 </tr>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="190"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="210"/>
 <br>
 Tushar Rakholiya 
 <br> 
@@ -43,7 +43,7 @@ Ramesh Kyasaram
 <a href="mailto:rk27713n@pace.edu">rk27713n@pace.edu</a>
 </td>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Brandon%20Mercado.jpeg" width="150"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Brandon%20Mercado.jpeg" width="130"/>
 <br>
 Brandon Mercado 
 <a href="mailto:brandon.c.mercado@pace.edu">brandon.c.mercado@pace.edu</a>
