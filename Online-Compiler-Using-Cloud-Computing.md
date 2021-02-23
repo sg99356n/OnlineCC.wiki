@@ -25,7 +25,7 @@ Harshada Chaudhary
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="220"/>
 <br>
-Sanath Gholap
+Sanath Gholap <br>
 <a href="mailto:sg99356n@pace.edu">sg99356n@pace.edu</a>
 </td>
 </tr>
@@ -39,7 +39,7 @@ Tushar Rakholiya
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="180"/>
 <br>
-Ramesh Kyasaram 
+Ramesh Kyasaram <br>
 <a href="mailto:rk27713n@pace.edu">rk27713n@pace.edu</a>
 </td>
 <td align="center" valign="center">
