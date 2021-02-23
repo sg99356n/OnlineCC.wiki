@@ -111,7 +111,7 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Acceptance Criteria](https://drive.google.com/file/d/1XOYKbo4z1bnxn_xJJMXBQhd9JoSdbXg1/view?usp=sharing)
 
                                         Semester II
-* [Acceptance Criteria]
+* [Acceptance Criteria](https://drive.google.com/file/d/1XOYKbo4z1bnxn_xJJMXBQhd9JoSdbXg1/view?usp=sharing)
 
 # User Stories
                                           Semester I
