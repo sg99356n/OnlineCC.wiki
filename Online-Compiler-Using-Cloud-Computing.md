@@ -111,9 +111,6 @@ languages support, code saving feature in the dedicated database for an authenti
                                           Semester I
 * [Project Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
-                                        Semester II
-* [Project Demo 2]
-
 # Acceptance Criteria
                                           Semester I
 * [Acceptance Criteria](https://drive.google.com/file/d/1XOYKbo4z1bnxn_xJJMXBQhd9JoSdbXg1/view?usp=sharing)
