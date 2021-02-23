@@ -63,8 +63,8 @@ collaborating in teams for a quick and accurate compilation of codes with multip
 languages support, code saving feature in the dedicated database for an authenticated user.
 
 # Architecture and Design
-* [System Design]
-* [Sequence Diagram]
+* [System Design](https://drive.google.com/file/d/1sGOSl4UuIsOC3iuL5nnL-Raz8srRZLwQ/view?usp=sharing)
+* [Sequence Diagram](https://drive.google.com/file/d/1sGOSl4UuIsOC3iuL5nnL-Raz8srRZLwQ/view?usp=sharing)
 
 # Technical Paper
 * [Technical Paper](https://drive.google.com/file/d/1xXbqQ_Y88PTYK0IZcaSSG6x8l72_1BP7/view?usp=sharing)
