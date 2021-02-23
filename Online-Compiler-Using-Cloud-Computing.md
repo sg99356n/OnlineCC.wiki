@@ -13,43 +13,39 @@
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Anchal.png" width="220"/>
 <br>
-Anchal Singh ("
+Anchal Singh 
 <a href="mailto:as12008n@pace.edu">as12008n@pace.edu</a>
-")"
 </td>
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Harshada.jpg" width="220"/>
 <br>
-Harshada Chaudhary ("
+Harshada Chaudhary 
 <a href="mailto:hc50187n@pace.edu">hc50187n@pace.edu</a>
-")"
 </td>
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2752.jpg" width="220"/>
 <br>
-Sanath Gholap("
+Sanath Gholap
 <a href="mailto:sg99356n@pace.edu">sg99356n@pace.edu</a>
-")"
-</td>
-<td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="190"/>
-<be>
-"Tushar Rakholiya ("
-<a href="mailto:tr56058n@pace.edu">tr56058n@pace.edu</a>
-")"
 </td>
 </tr>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="140"/>
-</br>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/IMG_2750.jpg" width="190"/>
+<br>
+Tushar Rakholiya 
+<br> 
+<a href="mailto:tr56058n@pace.edu">tr56058n@pace.edu</a>
+</td>
+<td align="center" valign="center">
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="180"/>
+<br>
 Ramesh Kyasaram 
 <a href="mailto:rk27713n@pace.edu">rk27713n@pace.edu</a>
 </td>
 <td align="center" valign="center">
-<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Brandon%20Mercado.jpeg" width="110"/>
+<img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Brandon%20Mercado.jpeg" width="150"/>
 <br>
-Brandon Mercado
-</br>
+Brandon Mercado 
 <a href="mailto:brandon.c.mercado@pace.edu">brandon.c.mercado@pace.edu</a>
 </td>
 </tr>
