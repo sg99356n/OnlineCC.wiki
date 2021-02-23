@@ -79,7 +79,11 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
 
                                         Semester II
-* [Presentation 1]
+## Presentation 
+* [Presentation Slides 1]
+* [Presentation Video]
+### Short Recording
+* [AWS video](https://www.youtube.com/watch?v=HP29MR8RVus)
 
 # Product Personas
 * [Persona 1](https://drive.google.com/file/d/1KGb06XyZ8yUub2d5_YtRX-8BYGo4lgjD/view?usp=sharing)
