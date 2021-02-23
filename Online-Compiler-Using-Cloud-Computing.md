@@ -83,7 +83,7 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Presentation Slides 1]
 * [Presentation Video]
 ### Short Recording
-* [AWS video](https://www.youtube.com/watch?v=HP29MR8RVus)
+* [AWS video](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
 
 # Product Personas
 * [Persona 1](https://drive.google.com/file/d/1KGb06XyZ8yUub2d5_YtRX-8BYGo4lgjD/view?usp=sharing)
