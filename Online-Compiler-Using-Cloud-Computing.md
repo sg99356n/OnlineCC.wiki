@@ -142,7 +142,7 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Source code](https://drive.google.com/drive/folders/1bHtTpsB_cqonQcy0j5fnbXa38-KTH2lj?usp=sharing)
 
 # Programming Languages, Scripts and Tools
-* Google Cloud Platform
+* AWS Cloud Platform
 * Python(Flask) (Middleware Business Logic)
 * HTML/CSS (Front-end)
 * MongoDB (Database)
