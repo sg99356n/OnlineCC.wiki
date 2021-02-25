@@ -81,7 +81,6 @@ languages support, code saving feature in the dedicated database for an authenti
                                         Semester II
 ## Presentation 
 * [Presentation 1](https://drive.google.com/file/d/13UELhJmnCxDdB8tw-jXwTOtobD0m07cn/view?usp=sharing)
-* [Presentation Video]
 ### Short Recording
 * [AWS video](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
 
