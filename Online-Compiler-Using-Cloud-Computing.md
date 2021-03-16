@@ -67,7 +67,7 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Sequence Diagram](https://drive.google.com/file/d/1sGOSl4UuIsOC3iuL5nnL-Raz8srRZLwQ/view?usp=sharing)
 
 # Technical Paper
-* [Technical Paper](https://drive.google.com/file/d/1xXbqQ_Y88PTYK0IZcaSSG6x8l72_1BP7/view?usp=sharing)
+* [Technical Paper](https://drive.google.com/file/d/1ZYAQUac_ZxMx0HhGz72L8MADkTPxecgR/view?usp=sharing)
 
 # User Manual
 * [User Manual](https://docs.google.com/document/d/1ycc7MXncVrQD2A5BzkWowBG4jRJzAipD4kDNkRMWBVY/edit?usp=sharing)
