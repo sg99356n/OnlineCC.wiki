@@ -81,8 +81,10 @@ languages support, code saving feature in the dedicated database for an authenti
                                         Semester II
 ## Presentation 
 * [Presentation 1](https://drive.google.com/file/d/13UELhJmnCxDdB8tw-jXwTOtobD0m07cn/view?usp=sharing)
+* [Presentation 2](https://drive.google.com/file/d/1YiXKqJm5_NNMKujUXgr_mazaLL-nATTn/view?usp=sharing)
 ### Short Recording
-* [AWS video](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
+* [Demo video1](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
+* [Demo video2]()
 
 # Product Personas
 * [Persona 1](https://drive.google.com/file/d/1KGb06XyZ8yUub2d5_YtRX-8BYGo4lgjD/view?usp=sharing)
@@ -105,6 +107,7 @@ languages support, code saving feature in the dedicated database for an authenti
 
                                         Semester II
 * [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
+* [Sprint 6]()
 
 # Project Demo
                                           Semester I
@@ -115,7 +118,8 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Acceptance Criteria](https://drive.google.com/file/d/1XOYKbo4z1bnxn_xJJMXBQhd9JoSdbXg1/view?usp=sharing)
 
                                         Semester II
-* [Acceptance Criteria](https://drive.google.com/file/d/1qMlEen_Q5GvqTvkqsInVjHThF1ASWkSu/view?usp=sharing)
+* [Acceptance Criteria 1](https://drive.google.com/file/d/1qMlEen_Q5GvqTvkqsInVjHThF1ASWkSu/view?usp=sharing)
+* [Acceptance Criteria 2](https://drive.google.com/file/d/1lGgDtn5ikZt_zIbIPlbeXC4MgPlhrlRM/view?usp=sharing)
 
 # User Stories
                                           Semester I
@@ -129,7 +133,8 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
                                         Semester II
-* [Test Cases](https://drive.google.com/file/d/1XlbNzp6oZAJAUKH2NAVz_ETJI9ZDmxJx/view?usp=sharing)
+* [Test Case 1](https://drive.google.com/file/d/1XlbNzp6oZAJAUKH2NAVz_ETJI9ZDmxJx/view?usp=sharing)
+* [Test Case 2](https://drive.google.com/file/d/1gDTk60KWLGRP7iDqbD9kDOyWlFwd4m7F/view?usp=sharing)
 
 # Burndown Chart
                                           Semester I
