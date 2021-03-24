@@ -66,6 +66,8 @@ languages support, code saving feature in the dedicated database for an authenti
 * [System Design](https://drive.google.com/file/d/1WpLaiL1fXRWtcOdu0DArw60gWuvg5j6U/view?usp=sharing)
 * [Sequence Diagram](https://drive.google.com/file/d/1sGOSl4UuIsOC3iuL5nnL-Raz8srRZLwQ/view?usp=sharing)
 
+# New Technologies
+
 # Technical Paper
 * [Technical Paper](https://drive.google.com/file/d/1sBkaU5GyIJQz-O99aWKogtPZ3F3UbjIk/view?usp=sharing)
 
@@ -84,7 +86,7 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Presentation 2](https://drive.google.com/file/d/1YiXKqJm5_NNMKujUXgr_mazaLL-nATTn/view?usp=sharing)
 ### Short Recording
 * [Demo video1](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
-* [Demo video2]()
+* [Demo video2](https://drive.google.com/file/d/1CzBZRnLZH0uoIdfyei7Ib4QWmm2_aVix/view?usp=sharing)
 
 # Product Personas
 * [Persona 1](https://drive.google.com/file/d/1KGb06XyZ8yUub2d5_YtRX-8BYGo4lgjD/view?usp=sharing)
