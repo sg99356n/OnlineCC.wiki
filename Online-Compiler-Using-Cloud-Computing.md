@@ -84,6 +84,8 @@ languages support, code saving feature in the dedicated database for an authenti
 ## Presentation 
 * [Presentation 1](https://drive.google.com/file/d/13UELhJmnCxDdB8tw-jXwTOtobD0m07cn/view?usp=sharing)
 * [Presentation 2](https://drive.google.com/file/d/1YiXKqJm5_NNMKujUXgr_mazaLL-nATTn/view?usp=sharing)
+* [Presentation 3](https://drive.google.com/file/d/1_pQUwEjA29wp-73pU9ObwyxwZIO8RBse/view?usp=sharing)
+
 ### Short Recording
 * [Demo video1](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
 * [Demo video2](https://drive.google.com/file/d/1CzBZRnLZH0uoIdfyei7Ib4QWmm2_aVix/view?usp=sharing)
@@ -99,6 +101,7 @@ languages support, code saving feature in the dedicated database for an authenti
 
                                         Semester II
 * [Product Backlog](https://drive.google.com/file/d/1uew6QVMsBL8s3aaSgDK0Ll9fUFkH4D-c/view?usp=sharing)
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1IL0v2ALKSG7jYWsNLRy_0gh7JD-CwegN-vcP70NIRrs/edit?usp=sharing)
 
 # Sprints & Retrospectives
                                           Semester I
@@ -109,7 +112,8 @@ languages support, code saving feature in the dedicated database for an authenti
 
                                         Semester II
 * [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
-* [Sprint 6]()
+* [Sprint 6](https://drive.google.com/file/d/1dp6Dc1ty1hw7InNfFFEUN1Sg0vCJ8SQJ/view?usp=sharing)
+* [Sprint 7](https://drive.google.com/file/d/1A06BJsQ-HwYAJwGHB3HBKHSceu7LwipZ/view?usp=sharing)
 
 # Project Demo
                                           Semester I
@@ -135,8 +139,9 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
 
                                         Semester II
-* [Test Case 1](https://drive.google.com/file/d/1XlbNzp6oZAJAUKH2NAVz_ETJI9ZDmxJx/view?usp=sharing)
-* [Test Case 2](https://drive.google.com/file/d/1gDTk60KWLGRP7iDqbD9kDOyWlFwd4m7F/view?usp=sharing)
+* [Test Case 5](https://drive.google.com/file/d/1XlbNzp6oZAJAUKH2NAVz_ETJI9ZDmxJx/view?usp=sharing)
+* [Test Case 6](https://drive.google.com/file/d/1gDTk60KWLGRP7iDqbD9kDOyWlFwd4m7F/view?usp=sharing)
+* [Test Case 7](https://docs.google.com/spreadsheets/d/1R93q2GdYycWbij3dFl987CsVHeEdRrHrhP7F7zsqgeA/edit?usp=sharing)
 
 # Burndown Chart
                                           Semester I
@@ -145,9 +150,10 @@ languages support, code saving feature in the dedicated database for an authenti
 * [Sprint Burndown 3](https://drive.google.com/file/d/14Vw-TShi-YHKyqCoMOuMaa56zb6n5E3s/view?usp=sharing)
 * [Sprint Burndown 4](https://drive.google.com/file/d/126p7jIabrdlRICuzXbwukUuJ3wYhX2UN/view?usp=sharing)
 
-                                        Semester II
+                                         Semester II
 * [Sprint Burndown 5](https://drive.google.com/file/d/1--Y-TNEfTafWWyn5nE-X0OTnSuvGUaNj/view?usp=sharing)
 * [Sprint Burndown 6](https://drive.google.com/file/d/13q1yoIddJPwLWScLjNp4tDY3Aq_kWzZJ/view?usp=sharing)
+* [Sprint Burndown 7](https://drive.google.com/file/d/10cOXi9rUFpOwtNP3hL90Axt8s8ucorQr/view?usp=sharing)
 
 # Source Code
 
