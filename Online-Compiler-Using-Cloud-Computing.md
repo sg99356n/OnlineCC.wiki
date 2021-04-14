@@ -163,7 +163,7 @@ languages support, code saving feature in the dedicated database for an authenti
 * AWS Cloud Platform
 * Python(Flask) (Middleware Business Logic)
 * HTML/CSS (Front-end)
-* MongoDB (Database)
+* DynamoDB (Database)
 * Google Docs, Sheets
 * Git/GitHub
 * Rest API
