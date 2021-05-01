@@ -67,8 +67,12 @@ Brandon Mercado
 
 # Final Application Artifacts
 ## Final Presentation 
+ * <p><a href="https://drive.google.com/file/d/1ISA_AXqnRRnlnmMkYFFl0VulQG0o-JnT/view?usp=sharing" rel="nofollow">Click to watch Final Presentation</a>
+ * <br><a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
 
 ## Final Application Demo
+ * <p><a href="https://drive.google.com/file/d/1UGsC4aqDLCrNeGVHXJF-H2ghehMGJZqF/view?usp=sharing" rel="nofollow">Click to watch Final Presentation</a>
+ * <br><a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
 
 ## Application Manuals
 ### Installation Manual
