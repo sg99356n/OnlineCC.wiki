@@ -62,26 +62,32 @@ Brandon Mercado
 </hr>
 
 # Architecture and Design
-* [System Design](https://drive.google.com/file/d/1WpLaiL1fXRWtcOdu0DArw60gWuvg5j6U/view?usp=sharing)
-* [Sequence Diagram](https://drive.google.com/file/d/1sGOSl4UuIsOC3iuL5nnL-Raz8srRZLwQ/view?usp=sharing)
+* <p><a href="https://drive.google.com/file/d/1b-0AvLZyelGWsZqXlGMbHnJ6H4a7Cm6m/view?usp=sharing" rel="nofollow">View System Design on AWS</a>
+* <p><a href="https://drive.google.com/file/d/1sY4KjBAckoPY1xtdraYsfjHatYIuSKNi/view?usp=sharing" rel="nofollow">View our System Design</a>
+* <p><a href="https://drive.google.com/file/d/17bwhMFCP6gqTKvYrffmn4dadppxsyxBe/view?usp=sharing" rel="nofollow">View our Sequence Diagram</a>
 
 # Final Application Artifacts
 ## Final Presentation 
- * <p><a href="https://drive.google.com/file/d/1ISA_AXqnRRnlnmMkYFFl0VulQG0o-JnT/view?usp=sharing" rel="nofollow">Click to watch Final Presentation</a>
- * <br><a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
+ * <p><a href="https://drive.google.com/file/d/1ISA_AXqnRRnlnmMkYFFl0VulQG0o-JnT/view?usp=sharing" rel="nofollow">Click to watch Final Presentation</a><br>
+ * <a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
 
 ## Final Application Demo
- * <p><a href="https://drive.google.com/file/d/1UGsC4aqDLCrNeGVHXJF-H2ghehMGJZqF/view?usp=sharing" rel="nofollow">Click to watch Final Presentation</a>
- * <br><a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
+ * <p><a href="https://drive.google.com/file/d/1UGsC4aqDLCrNeGVHXJF-H2ghehMGJZqF/view?usp=sharing" rel="nofollow">Click to watch Final Application Demo</a><br>
+ * <a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
 
 ## Application Manuals
 ### Installation Manual
-
+ * <p><a href=" " rel="nofollow">View Installation Manual as PDF</a><br>
+ * <a id="user-content-raw-url" href="" rel="nofollow">Download Installation Manual in Word Docs</a></p>
 ### User Manuals
-
+ * <p><a href=" " rel="nofollow">View User Manual as PDF</a>
+ * <a id="user-content-raw-url" href=" " rel="nofollow">Download User Manual in Word Docs</a></p>
 
 ## Technical Paper
-* [Technical Paper](https://drive.google.com/file/d/1sBkaU5GyIJQz-O99aWKogtPZ3F3UbjIk/view?usp=sharing)
+<p><a href="https://drive.google.com/file/d/1hA1rWCnhxrJiOoBxW5qZdGBZhF3k0vdI/view?usp=sharing">View Final Technical Paper as PDF</a><br>
+<a id="user-content-raw-url" href="https://drive.google.com/file/d/1t2tkF0RZDIvFvqBx9uj-tGdjqRxZed9g/view?usp=sharing" rel="nofollow">Download Final Technical Paper as Word Document</a></p>
+<hr>
+<h2>
 
 # Semester 2-CS692 Deliverables
 
