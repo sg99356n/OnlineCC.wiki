@@ -99,7 +99,7 @@ Brandon Mercado
 * [Presentation 4](https://drive.google.com/file/d/17MUyftT9WHRtxKQb0_c2N1B5FuI1YRyb/view?usp=sharing)
  
     
-## Sprint Burndown Charts   
+## Sprint Burndown Charts & Completed stories/tasks  
 * [Sprint Burndown 5](https://drive.google.com/file/d/1S1992Oo96Vwf1-AAXH3EWZiSKP6_otRj/view?usp=sharing)
 * [Sprint Burndown 6](https://drive.google.com/file/d/11LrHW2-nVlzrzJVpIk69x3N8XjS_hFqC/view?usp=sharing)
 * [Sprint Burndown 7](https://drive.google.com/file/d/1DRm99S2Rp0bcuACY4qogJqkUfCWMhSds/view?usp=sharing)
@@ -111,7 +111,7 @@ Brandon Mercado
 * [Presentation 2](https://docs.google.com/presentation/d/1hfJx4XMHo3BClxT2KnSebzimxSghZOQl/edit#slide=id.p1)
 * [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
 
-## Sprint Burndown Charts 
+## Sprint Burndown Charts & Completed stories/tasks 
 * [Sprint Burndown 1](https://drive.google.com/file/d/1ElcxBkh0XtC4ffhlAb78mTwWyaI5sRLX/view?usp=sharing)
 * [Sprint Burndown 2](https://drive.google.com/file/d/1y29tCtznjzZLr5-fjUTubZDks4n5K37V/view?usp=sharing)
 * [Sprint Burndown 3](https://drive.google.com/file/d/1PDMKXQOnqmvyhOlXUaAZiF3rxFnKTv_s/view?usp=sharing)
