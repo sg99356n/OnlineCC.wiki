@@ -112,9 +112,9 @@ Brandon Mercado
 * [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
 
 ## Sprint Burndown Charts & Completed stories/tasks 
-* [Sprint Burndown 1](https://drive.google.com/file/d/1ElcxBkh0XtC4ffhlAb78mTwWyaI5sRLX/view?usp=sharing)
-* [Sprint Burndown 2](https://drive.google.com/file/d/1y29tCtznjzZLr5-fjUTubZDks4n5K37V/view?usp=sharing)
-* [Sprint Burndown 3](https://drive.google.com/file/d/1PDMKXQOnqmvyhOlXUaAZiF3rxFnKTv_s/view?usp=sharing)
+* [Sprint Burndown 1](https://drive.google.com/file/d/1zYDUgx5fxE-lx-uqyaWqQq9E91SmwCpK/view?usp=sharing)
+* [Sprint Burndown 2](https://drive.google.com/file/d/1acSX8IHSzkdGgwBEh2Q059qG7RZKHLP2/view?usp=sharing)
+* [Sprint Burndown 3](https://drive.google.com/file/d/1SA2fS3M731S41WSvBkq12_WKbkl8AIuL/view?usp=sharing)
 * [Sprint Burndown 4](https://drive.google.com/file/d/1TMrSNV-YpXFh0jnpqXhfWdHhZAAZmpKP/view?usp=sharing)                                     
 
 # Additional Project Artifacts
