@@ -109,7 +109,7 @@ Brandon Mercado
 * [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
 * [Sprint 6](https://drive.google.com/file/d/1dp6Dc1ty1hw7InNfFFEUN1Sg0vCJ8SQJ/view?usp=sharing)
 * [Sprint 7](https://drive.google.com/file/d/1A06BJsQ-HwYAJwGHB3HBKHSceu7LwipZ/view?usp=sharing)
-* [Sprint 8](https://drive.google.com/file/d/1ATmsRvmDtkjgsV6JQBKkl6973YogW43s/view?usp=sharing)
+* [Sprint 8](https://drive.google.com/file/d/1qowUtOUFc6e8ikdJpC_OtBAV4PLABw-V/view?usp=sharing)
 
 # Semester 1-CS691 Deliverables   
 ## Presentations                           
