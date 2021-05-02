@@ -69,19 +69,19 @@ Brandon Mercado
 # Final Application Artifacts
 ## Final Presentation 
  * <p><a href="https://drive.google.com/file/d/1ISA_AXqnRRnlnmMkYFFl0VulQG0o-JnT/view?usp=sharing" rel="nofollow">Click to watch Final Presentation</a><br>
- * <a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
+
 
 ## Final Application Demo
  * <p><a href="https://drive.google.com/file/d/1UGsC4aqDLCrNeGVHXJF-H2ghehMGJZqF/view?usp=sharing" rel="nofollow">Click to watch Final Application Demo</a><br>
- * <a id="user-content-raw-url" href="" rel="nofollow">Click to download mp4 File</a></p>
+
 
 ## Application Manuals
 ### Installation Manual
  * <p><a href="https://drive.google.com/file/d/1Dx3_MVceVHTfHyZeM-oviLVItaouVLHC/view?usp=sharing" rel="nofollow">View Installation Manual as PDF</a><br>
- * <a id="user-content-raw-url" href="" rel="nofollow">Download Installation Manual in Word Docs</a></p>
+
 ### User Manuals
  * <p><a href="https://drive.google.com/file/d/11LQ4twRaaIc3ckFB8GWl3Xwb7IaT38mg/view?usp=sharing" rel="nofollow">View User Manual as PDF</a>
- * <a id="user-content-raw-url" href=" " rel="nofollow">Download User Manual in Word Docs</a></p>
+
 
 ## Technical Paper
 <p><a href="https://drive.google.com/file/d/1hA1rWCnhxrJiOoBxW5qZdGBZhF3k0vdI/view?usp=sharing">View Final Technical Paper as PDF</a><br>
@@ -98,7 +98,6 @@ Brandon Mercado
 * [Presentation 3](https://drive.google.com/file/d/1_pQUwEjA29wp-73pU9ObwyxwZIO8RBse/view?usp=sharing)
 * [Presentation 4](https://drive.google.com/file/d/17MUyftT9WHRtxKQb0_c2N1B5FuI1YRyb/view?usp=sharing)
  
-## Sprint Completed Tasks
     
 ## Sprint Burndown Charts   
 * [Sprint Burndown 5](https://drive.google.com/file/d/1S1992Oo96Vwf1-AAXH3EWZiSKP6_otRj/view?usp=sharing)
@@ -111,9 +110,6 @@ Brandon Mercado
 * [Presentation 1](https://docs.google.com/presentation/d/1q4ViTHeQtvHRubjbvFNmmpi_g16eDaDq/edit#slide=id.p6)
 * [Presentation 2](https://docs.google.com/presentation/d/1hfJx4XMHo3BClxT2KnSebzimxSghZOQl/edit#slide=id.p1)
 * [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
-
-## Sprint Completed Tasks
-
 
 ## Sprint Burndown Charts 
 * [Sprint Burndown 1](https://drive.google.com/file/d/1ElcxBkh0XtC4ffhlAb78mTwWyaI5sRLX/view?usp=sharing)
@@ -149,6 +145,8 @@ Brandon Mercado
 * [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)
 
                                         Semester II
+### Sprints & Retrospectives
+
 * [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
 * [Sprint 6](https://drive.google.com/file/d/1dp6Dc1ty1hw7InNfFFEUN1Sg0vCJ8SQJ/view?usp=sharing)
 * [Sprint 7](https://drive.google.com/file/d/1A06BJsQ-HwYAJwGHB3HBKHSceu7LwipZ/view?usp=sharing)
