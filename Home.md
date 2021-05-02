@@ -115,7 +115,13 @@ Brandon Mercado
 * [Sprint Burndown 1](https://drive.google.com/file/d/1zYDUgx5fxE-lx-uqyaWqQq9E91SmwCpK/view?usp=sharing)
 * [Sprint Burndown 2](https://drive.google.com/file/d/1acSX8IHSzkdGgwBEh2Q059qG7RZKHLP2/view?usp=sharing)
 * [Sprint Burndown 3](https://drive.google.com/file/d/1SA2fS3M731S41WSvBkq12_WKbkl8AIuL/view?usp=sharing)
-* [Sprint Burndown 4](https://drive.google.com/file/d/1TMrSNV-YpXFh0jnpqXhfWdHhZAAZmpKP/view?usp=sharing)                                     
+* [Sprint Burndown 4](https://drive.google.com/file/d/1TMrSNV-YpXFh0jnpqXhfWdHhZAAZmpKP/view?usp=sharing)   
+
+### Sprints & Retrospectives   
+* [Sprint 1](https://drive.google.com/file/d/16ir34C7L5PYI5TsfE8EU2IQ_ouEs40Mk/view?usp=sharing)
+* [Sprint 2](https://drive.google.com/file/d/1_sRlYyk8tO4Uf4BoV8lmK6V3FaE34f2E/view?usp=sharing)
+* [Sprint 3](https://drive.google.com/file/d/16_pxy-unN37uaWORUxfcW50ODEdgES3J/view?usp=sharing)
+* [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)                               
 
 # Additional Project Artifacts
 
@@ -130,12 +136,9 @@ Brandon Mercado
 * [Persona 3](https://drive.google.com/file/d/1C7Jw8lsI3XUo8h2IZx4r1ozixF-ertcp/view?usp=sharing)
 
 
-### Sprints & Retrospectives
-                                          Semester I
-* [Sprint 1](https://drive.google.com/file/d/16ir34C7L5PYI5TsfE8EU2IQ_ouEs40Mk/view?usp=sharing)
-* [Sprint 2](https://drive.google.com/file/d/1_sRlYyk8tO4Uf4BoV8lmK6V3FaE34f2E/view?usp=sharing)
-* [Sprint 3](https://drive.google.com/file/d/16_pxy-unN37uaWORUxfcW50ODEdgES3J/view?usp=sharing)
-* [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)
+
+                                   
+
 
                                         Semester II
 ### Sprints & Retrospectives
