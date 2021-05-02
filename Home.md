@@ -149,20 +149,9 @@ Brandon Mercado
                                           Semester I
 * [Project Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
-### Acceptance Criteria
-                                          Semester I
-* [Acceptance Criteria](https://drive.google.com/file/d/1XOYKbo4z1bnxn_xJJMXBQhd9JoSdbXg1/view?usp=sharing)
-
-                                        Semester II
-* [Acceptance Criteria 1](https://drive.google.com/file/d/1qMlEen_Q5GvqTvkqsInVjHThF1ASWkSu/view?usp=sharing)
-* [Acceptance Criteria 2](https://drive.google.com/file/d/1lGgDtn5ikZt_zIbIPlbeXC4MgPlhrlRM/view?usp=sharing)
-
-### User Stories
-                                          Semester I
-* [User Stories](https://drive.google.com/file/d/1Zo3e2i8mK4Xrov7Ka2JhXHWb9g5IwGvs/view?usp=sharing)
-
-                                        Semester II
-* [User Stories](https://drive.google.com/file/d/1zx1qtjw-rrk16DkOCmC5avjLgn79zlNP/view?usp=sharing)
+### User Stories and Acceptance Criteria
+                                 
+* [User Stories and Acceptance Criteria](https://drive.google.com/file/d/1vsvvqFigcRiPowCwFHUafGqWwWh-TC_C/view?usp=sharing)
 
 ### Test Cases
                                           Semester I
