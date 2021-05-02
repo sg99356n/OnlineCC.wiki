@@ -77,7 +77,7 @@ Brandon Mercado
 
 ## Application Manuals
 ### Installation Manual
- * <p><a href="https://drive.google.com/file/d/1k0fr-riNH-9J3rMiyt4Ct5bKAwYF7Mds/view?usp=sharing" rel="nofollow">View Installation Manual as PDF</a><br>
+ * <p><a href="https://drive.google.com/file/d/1Dx3_MVceVHTfHyZeM-oviLVItaouVLHC/view?usp=sharing" rel="nofollow">View Installation Manual as PDF</a><br>
  * <a id="user-content-raw-url" href="" rel="nofollow">Download Installation Manual in Word Docs</a></p>
 ### User Manuals
  * <p><a href="https://drive.google.com/file/d/11LQ4twRaaIc3ckFB8GWl3Xwb7IaT38mg/view?usp=sharing" rel="nofollow">View User Manual as PDF</a>
