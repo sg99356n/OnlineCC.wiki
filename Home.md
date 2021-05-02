@@ -85,7 +85,7 @@ Brandon Mercado
 
 ## Technical Paper
 <p><a href="https://drive.google.com/file/d/1hA1rWCnhxrJiOoBxW5qZdGBZhF3k0vdI/view?usp=sharing">View Final Technical Paper as PDF</a><br>
-<a id="user-content-raw-url" href="https://drive.google.com/file/d/1t2tkF0RZDIvFvqBx9uj-tGdjqRxZed9g/view?usp=sharing" rel="nofollow">Download Final Technical Paper as Word Document</a></p>
+<a id="user-content-raw-url" href="https://drive.google.com/file/d/1t2tkF0RZDIvFvqBx9uj-tGdjqRxZed9g/view?usp=sharing" rel="nofollow">Final Technical Paper as Word Document</a></p>
 <hr>
 <h2>
 
