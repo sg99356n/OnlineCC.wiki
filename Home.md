@@ -77,10 +77,10 @@ Brandon Mercado
 
 ## Application Manuals
 ### Installation Manual
- * <p><a href=" " rel="nofollow">View Installation Manual as PDF</a><br>
+ * <p><a href="https://drive.google.com/file/d/1k0fr-riNH-9J3rMiyt4Ct5bKAwYF7Mds/view?usp=sharing" rel="nofollow">View Installation Manual as PDF</a><br>
  * <a id="user-content-raw-url" href="" rel="nofollow">Download Installation Manual in Word Docs</a></p>
 ### User Manuals
- * <p><a href=" " rel="nofollow">View User Manual as PDF</a>
+ * <p><a href="https://drive.google.com/file/d/1eTeo0mntd7aGdG-0zN6iUJZvoCq3JTIN/view?usp=sharing" rel="nofollow">View User Manual as PDF</a>
  * <a id="user-content-raw-url" href=" " rel="nofollow">Download User Manual in Word Docs</a></p>
 
 ## Technical Paper
@@ -132,13 +132,14 @@ Brandon Mercado
 * [Persona 2](https://drive.google.com/file/d/1uMiXhbsxHZJjrzOepjghUUmc_wLKPFTX/view?usp=sharing)
 * [Persona 3](https://drive.google.com/file/d/1C7Jw8lsI3XUo8h2IZx4r1ozixF-ertcp/view?usp=sharing)
 
-### Product Backlog
+###Backlog
                                           Semester I
-* [Product Backlog](https://drive.google.com/file/d/19glnYkKq2sYP3kIB7lRpUO7B-GN39DFS/view?usp=sharing)
+* [Backlog](https://drive.google.com/file/d/19glnYkKq2sYP3kIB7lRpUO7B-GN39DFS/view?usp=sharing)
 
                                         Semester II
-* [Product Backlog](https://drive.google.com/file/d/1uew6QVMsBL8s3aaSgDK0Ll9fUFkH4D-c/view?usp=sharing)
-* [Product Backlog](https://docs.google.com/spreadsheets/d/1IL0v2ALKSG7jYWsNLRy_0gh7JD-CwegN-vcP70NIRrs/edit?usp=sharing)
+* [Backlog 1](https://drive.google.com/file/d/1uew6QVMsBL8s3aaSgDK0Ll9fUFkH4D-c/view?usp=sharing)
+* [Backlog 2](https://docs.google.com/spreadsheets/d/1IL0v2ALKSG7jYWsNLRy_0gh7JD-CwegN-vcP70NIRrs/edit?usp=sharing)
+* [Backlog 3](https://drive.google.com/file/d/1iLwDznTQnNB0VwKxX4dXJnD-y7_Vkp6v/view?usp=sharing)
 
 ### Sprints & Retrospectives
                                           Semester I
@@ -151,6 +152,7 @@ Brandon Mercado
 * [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
 * [Sprint 6](https://drive.google.com/file/d/1dp6Dc1ty1hw7InNfFFEUN1Sg0vCJ8SQJ/view?usp=sharing)
 * [Sprint 7](https://drive.google.com/file/d/1A06BJsQ-HwYAJwGHB3HBKHSceu7LwipZ/view?usp=sharing)
+* [Sprint 8](https://drive.google.com/file/d/1ATmsRvmDtkjgsV6JQBKkl6973YogW43s/view?usp=sharing)
 
 ### Project Demo
                                           Semester I
@@ -179,6 +181,7 @@ Brandon Mercado
 * [Test Case 5](https://drive.google.com/file/d/1XlbNzp6oZAJAUKH2NAVz_ETJI9ZDmxJx/view?usp=sharing)
 * [Test Case 6](https://drive.google.com/file/d/1gDTk60KWLGRP7iDqbD9kDOyWlFwd4m7F/view?usp=sharing)
 * [Test Case 7](https://docs.google.com/spreadsheets/d/1R93q2GdYycWbij3dFl987CsVHeEdRrHrhP7F7zsqgeA/edit?usp=sharing)
+* [Test Case 8](https://drive.google.com/file/d/14If8i5MwFa8dY5zWnUi4TtKrAefKB8-h/view?usp=sharing)
 
 
 ### Source Code
