@@ -105,6 +105,12 @@ Brandon Mercado
 * [Sprint Burndown 7](https://drive.google.com/file/d/1DRm99S2Rp0bcuACY4qogJqkUfCWMhSds/view?usp=sharing)
 * [Sprint Burndown 8](https://drive.google.com/file/d/1mzlsh33edP5zLg2ik_4TYt9emPalkmic/view?usp=sharing)
 
+### Sprints & Retrospectives
+* [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
+* [Sprint 6](https://drive.google.com/file/d/1dp6Dc1ty1hw7InNfFFEUN1Sg0vCJ8SQJ/view?usp=sharing)
+* [Sprint 7](https://drive.google.com/file/d/1A06BJsQ-HwYAJwGHB3HBKHSceu7LwipZ/view?usp=sharing)
+* [Sprint 8](https://drive.google.com/file/d/1ATmsRvmDtkjgsV6JQBKkl6973YogW43s/view?usp=sharing)
+
 # Semester 1-CS691 Deliverables   
 ## Presentations                           
 * [Presentation 1](https://docs.google.com/presentation/d/1q4ViTHeQtvHRubjbvFNmmpi_g16eDaDq/edit#slide=id.p6)
@@ -140,13 +146,7 @@ Brandon Mercado
                                    
 
 
-                                        Semester II
-### Sprints & Retrospectives
-
-* [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
-* [Sprint 6](https://drive.google.com/file/d/1dp6Dc1ty1hw7InNfFFEUN1Sg0vCJ8SQJ/view?usp=sharing)
-* [Sprint 7](https://drive.google.com/file/d/1A06BJsQ-HwYAJwGHB3HBKHSceu7LwipZ/view?usp=sharing)
-* [Sprint 8](https://drive.google.com/file/d/1ATmsRvmDtkjgsV6JQBKkl6973YogW43s/view?usp=sharing)
+        
 
 ### Project Demo
                                           Semester I
