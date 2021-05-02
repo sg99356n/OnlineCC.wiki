@@ -151,7 +151,7 @@ Brandon Mercado
 
 ### User Stories and Acceptance Criteria
                                  
-* [User Stories and Acceptance Criteria](https://drive.google.com/file/d/1vsvvqFigcRiPowCwFHUafGqWwWh-TC_C/view?usp=sharing)
+* [User Stories and Acceptance Criteria](https://drive.google.com/file/d/1S3VILxD9-iI7CJl9DxZs1OfH_XRks8uz/view?usp=sharing)
 
 ### Test Cases
                                           Semester I
