@@ -96,13 +96,15 @@ Brandon Mercado
 * [Presentation 1](https://drive.google.com/file/d/13UELhJmnCxDdB8tw-jXwTOtobD0m07cn/view?usp=sharing)
 * [Presentation 2](https://drive.google.com/file/d/1YiXKqJm5_NNMKujUXgr_mazaLL-nATTn/view?usp=sharing)
 * [Presentation 3](https://drive.google.com/file/d/1_pQUwEjA29wp-73pU9ObwyxwZIO8RBse/view?usp=sharing)
+* [Presentation 4](https://drive.google.com/file/d/17MUyftT9WHRtxKQb0_c2N1B5FuI1YRyb/view?usp=sharing)
  
 ## Sprint Completed Tasks
     
 ## Sprint Burndown Charts   
-* [Sprint Burndown 5](https://drive.google.com/file/d/1--Y-TNEfTafWWyn5nE-X0OTnSuvGUaNj/view?usp=sharing)
-* [Sprint Burndown 6](https://drive.google.com/file/d/13q1yoIddJPwLWScLjNp4tDY3Aq_kWzZJ/view?usp=sharing)
-* [Sprint Burndown 7](https://drive.google.com/file/d/10cOXi9rUFpOwtNP3hL90Axt8s8ucorQr/view?usp=sharing)
+* [Sprint Burndown 5](https://drive.google.com/file/d/1S1992Oo96Vwf1-AAXH3EWZiSKP6_otRj/view?usp=sharing)
+* [Sprint Burndown 6](https://drive.google.com/file/d/11LrHW2-nVlzrzJVpIk69x3N8XjS_hFqC/view?usp=sharing)
+* [Sprint Burndown 7](https://drive.google.com/file/d/1DRm99S2Rp0bcuACY4qogJqkUfCWMhSds/view?usp=sharing)
+* [Sprint Burndown 8](https://drive.google.com/file/d/1mzlsh33edP5zLg2ik_4TYt9emPalkmic/view?usp=sharing)
 
 # Semester 1-CS691 Deliverables   
 ## Presentations                           
@@ -114,10 +116,10 @@ Brandon Mercado
 
 
 ## Sprint Burndown Charts 
-* [Sprint Burndown 1](https://drive.google.com/file/d/13Um-ApGT0nQMWjNuTBU3lHb5KTTEboXh/view?usp=sharing)
-* [Sprint Burndown 2](https://drive.google.com/file/d/1oMaNp1PHWRAUr8HDlZknCWtukTb9Njf-/view?usp=sharing)
-* [Sprint Burndown 3](https://drive.google.com/file/d/14Vw-TShi-YHKyqCoMOuMaa56zb6n5E3s/view?usp=sharing)
-* [Sprint Burndown 4](https://drive.google.com/file/d/126p7jIabrdlRICuzXbwukUuJ3wYhX2UN/view?usp=sharing)                                     
+* [Sprint Burndown 1](https://drive.google.com/file/d/1ElcxBkh0XtC4ffhlAb78mTwWyaI5sRLX/view?usp=sharing)
+* [Sprint Burndown 2](https://drive.google.com/file/d/1y29tCtznjzZLr5-fjUTubZDks4n5K37V/view?usp=sharing)
+* [Sprint Burndown 3](https://drive.google.com/file/d/1PDMKXQOnqmvyhOlXUaAZiF3rxFnKTv_s/view?usp=sharing)
+* [Sprint Burndown 4](https://drive.google.com/file/d/1TMrSNV-YpXFh0jnpqXhfWdHhZAAZmpKP/view?usp=sharing)                                     
 
 # Additional Project Artifacts
 
