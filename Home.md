@@ -120,6 +120,7 @@ Brandon Mercado
 # Additional Project Artifacts
 
 ### Short Recording
+* [Project Demo 2](https://drive.google.com/file/d/1B1FN3YptyFToeprYkr8_oIjf9yvHcWF6/view?usp=sharing)
 * [Demo video1](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
 * [Demo video2](https://drive.google.com/file/d/1CzBZRnLZH0uoIdfyei7Ib4QWmm2_aVix/view?usp=sharing)
 
@@ -129,13 +130,11 @@ Brandon Mercado
 * [Persona 3](https://drive.google.com/file/d/1C7Jw8lsI3XUo8h2IZx4r1ozixF-ertcp/view?usp=sharing)
 
 ### Backlog
-                                          Semester I
-* [Backlog](https://drive.google.com/file/d/19glnYkKq2sYP3kIB7lRpUO7B-GN39DFS/view?usp=sharing)
-
-                                        Semester II
-* [Backlog 1](https://drive.google.com/file/d/1uew6QVMsBL8s3aaSgDK0Ll9fUFkH4D-c/view?usp=sharing)
-* [Backlog 2](https://docs.google.com/spreadsheets/d/1IL0v2ALKSG7jYWsNLRy_0gh7JD-CwegN-vcP70NIRrs/edit?usp=sharing)
-* [Backlog 3](https://drive.google.com/file/d/1iLwDznTQnNB0VwKxX4dXJnD-y7_Vkp6v/view?usp=sharing)
+                                          Semester I & Semester II
+* [Backlog 1](https://drive.google.com/file/d/19glnYkKq2sYP3kIB7lRpUO7B-GN39DFS/view?usp=sharing)                                     
+* [Backlog 2](https://drive.google.com/file/d/1uew6QVMsBL8s3aaSgDK0Ll9fUFkH4D-c/view?usp=sharing)
+* [Backlog 3](https://docs.google.com/spreadsheets/d/1IL0v2ALKSG7jYWsNLRy_0gh7JD-CwegN-vcP70NIRrs/edit?usp=sharing)
+* [Backlog 4](https://drive.google.com/file/d/1iLwDznTQnNB0VwKxX4dXJnD-y7_Vkp6v/view?usp=sharing)
 
 ### Sprints & Retrospectives
                                           Semester I
@@ -155,9 +154,6 @@ Brandon Mercado
 ### Project Demo
                                           Semester I
 * [Project Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
-
-                                          Semester II
-* [Project Demo 2](https://drive.google.com/file/d/1B1FN3YptyFToeprYkr8_oIjf9yvHcWF6/view?usp=sharing)
 
 ### Acceptance Criteria
                                           Semester I
@@ -183,7 +179,6 @@ Brandon Mercado
 * [Test Case 6](https://drive.google.com/file/d/1gDTk60KWLGRP7iDqbD9kDOyWlFwd4m7F/view?usp=sharing)
 * [Test Case 7](https://docs.google.com/spreadsheets/d/1R93q2GdYycWbij3dFl987CsVHeEdRrHrhP7F7zsqgeA/edit?usp=sharing)
 * [Test Case 8](https://drive.google.com/file/d/14If8i5MwFa8dY5zWnUi4TtKrAefKB8-h/view?usp=sharing)
-
 
 ### Source Code
 
