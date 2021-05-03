@@ -72,7 +72,8 @@ Brandon Mercado
 
 
 ## Final Application Demo
- * <p><a href="https://mediaspace.pace.edu/media/Final%20Product%20Demo/1_lnfw0msy" rel="nofollow">Click to watch Final Application Demo</a><br>
+ * <p><a href="https://mediaspace.pace.edu/media/Final%20Product%20Demo/1_lnfw0msy" rel="nofollow">Click to watch Final Product Demo</a>
+ * <p><a href="https://mediaspace.pace.edu/media/Code%20Explanation%20Video/1_1i0p647f" rel="nofollow">Click to watch Final Application Code Demo</a>
 
 
 ## Application Manuals
@@ -167,7 +168,7 @@ Brandon Mercado
 
 ### Source Code
 
-* [To see the code please visit the code section repository](https://github.com/sg99356n/OnlineCC)
+* [To see the source code please visit the code section repository](https://github.com/sg99356n/OnlineCC)
 
 ### Programming Languages, Scripts and Tools
 * AWS Cloud Platform
