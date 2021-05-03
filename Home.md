@@ -62,9 +62,9 @@ Brandon Mercado
 </hr>
 
 # Architecture and Design
-* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/AWS%20Architecture.PNG" rel="nofollow">View System Design on AWS</a>
+* <p><a href="https://drive.google.com/file/d/1XTomOfZ5XsH41lx4izGKM7r1ZfQRJ5RG/view?usp=sharing" rel="nofollow">View System Design on AWS</a>
 * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/System%20Architecture.PNG" rel="nofollow">View our System Design</a>
-* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sequence%20Diagram.png" rel="nofollow">View our Sequence Diagram</a>
+* <p><a href="https://drive.google.com/file/d/1GG-tfHxzIbIg0TiBqQ7FMFXFBoJpgOZl/view?usp=sharing" rel="nofollow">View our Sequence Diagram</a>
 
 # Final Application Artifacts
 ## Final Presentation 
@@ -77,7 +77,7 @@ Brandon Mercado
 
 ## Application Manuals
 ### Installation Manual
- * <p><a href="https://drive.google.com/file/d/1Dx3_MVceVHTfHyZeM-oviLVItaouVLHC/view?usp=sharing" rel="nofollow">View Installation Manual as PDF</a><br>
+ * <p><a href="https://drive.google.com/file/d/1haaItKE8165DmBFJhIm81MKhPkmOSNMt/view?usp=sharing" rel="nofollow">View Installation Manual as PDF</a><br>
 
 ### User Manuals
  * <p><a href="https://drive.google.com/file/d/11LQ4twRaaIc3ckFB8GWl3Xwb7IaT38mg/view?usp=sharing" rel="nofollow">View User Manual as PDF</a>
@@ -85,7 +85,7 @@ Brandon Mercado
 
 ## Technical Paper
 <p><a href="https://drive.google.com/file/d/1hA1rWCnhxrJiOoBxW5qZdGBZhF3k0vdI/view?usp=sharing">View Final Technical Paper as PDF</a><br>
-<a id="user-content-raw-url" href="https://drive.google.com/file/d/1t2tkF0RZDIvFvqBx9uj-tGdjqRxZed9g/view?usp=sharing" rel="nofollow">Final Technical Paper as Word Document</a></p>
+<a id="user-content-raw-url" href="https://drive.google.com/file/d/1H20mqTiwu0GXiFwgO14N2_4sLFTMy0rd/view?usp=sharing" rel="nofollow">Final Technical Paper as Word Document</a></p>
 <hr>
 <h2>
 
@@ -100,7 +100,7 @@ Brandon Mercado
  
     
 ## Sprint Burndown Charts & Completed stories/tasks  
-* [Sprint Burndown 5](https://drive.google.com/file/d/1S1992Oo96Vwf1-AAXH3EWZiSKP6_otRj/view?usp=sharing)
+* [Sprint Burndown 5](https://mediaspace.pace.edu/media/Presentation%20Video%205/1_bqcwcdmu)
 * [Sprint Burndown 6](https://drive.google.com/file/d/11LrHW2-nVlzrzJVpIk69x3N8XjS_hFqC/view?usp=sharing)
 * [Sprint Burndown 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation7.pptx)
 * [Sprint Burndown 8](https://drive.google.com/file/d/1mzlsh33edP5zLg2ik_4TYt9emPalkmic/view?usp=sharing)
