@@ -104,13 +104,13 @@ Brandon Mercado
 * [Presentation video 7](https://mediaspace.pace.edu/media/Presentation%20Video%207/1_ilsspfpd)
 * [Presentation video 8](https://mediaspace.pace.edu/media/Presentation%20Video%208/1_ritp9ec4)
 
-## Sprint Burndown Charts & Completed stories/tasks  
+## Sprint Burndown Charts 
 * [Sprint Burndown 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%205%20Burndown.xlsx%20-%20Sheet1.pdf)
 * [Sprint Burndown 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%206%20Burndown.xlsx%20-%20Sheet1.pdf)
 * [Sprint Burndown 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%207%20burndown.png)
 * [Sprint Burndown 8](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint-8%20burndown.png)
 
-### Sprints & Retrospectives
+### Sprint Report & Retrospectives
 * [Sprint 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%205%20Report%20and%20Retrospective.pdf)
 * [Sprint 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%206%20Report%20and%20Retrospective.pdf)
 * [Sprint 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%207%20Report%20and%20Retrospectives.pdf)
@@ -135,13 +135,13 @@ Brandon Mercado
 * [Presentation video 3](https://mediaspace.pace.edu/edit/1_3ir8gb3k)
 * [Presentation video 4](https://mediaspace.pace.edu/media/Presentation%20video%204/1_anfvwo3j)
 
-## Sprint Burndown Charts & Completed stories/tasks 
+## Sprint Burndown Charts 
 * [Sprint Burndown 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%201%20Burndown(Hours).pdf)
 * [Sprint Burndown 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%202%20Burndown(Hours).pdf)
 * [Sprint Burndown 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203%20Burndown(Hours).pdf)
 * [Sprint Burndown 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204%20Burndown.pdf)   
 
-### Sprints & Retrospectives   
+### Sprint Report & Retrospectives   
 * [Sprint 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint1.pdf)
 * [Sprint 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%202.pdf)
 * [Sprint 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203.pdf)
