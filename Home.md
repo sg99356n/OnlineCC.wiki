@@ -68,7 +68,7 @@ Brandon Mercado
 
 # Final Application Artifacts
 ## Final Presentation 
- * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presenatation8.pptx" rel="nofollow">Click to watch Final Presentation</a><br>
+ * <p><a href="https://mediaspace.pace.edu/media/Presentation%20Video%208/1_ritp9ec4" rel="nofollow">Click to watch Final Presentation</a><br>
 
 
 ## Final Application Demo
