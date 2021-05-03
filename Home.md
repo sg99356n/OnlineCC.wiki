@@ -166,7 +166,7 @@ Brandon Mercado
 
 ### User Stories and Acceptance Criteria
                                  
-* [User Stories and Acceptance Criteria](https://drive.google.com/file/d/1S3VILxD9-iI7CJl9DxZs1OfH_XRks8uz/view?usp=sharing)
+* [User Stories and Acceptance Criteria](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/Final%20Additional%20Docs/UpdatedFinal%20User%20Stories%20and%20Acceptance%20criteria-min.pdf)
 
 ### Test Cases
                                           Semester I
