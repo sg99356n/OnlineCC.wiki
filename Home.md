@@ -72,12 +72,12 @@ Brandon Mercado
 
 
 ## Final Application Demo
- * <p><a href="https://drive.google.com/file/d/1UGsC4aqDLCrNeGVHXJF-H2ghehMGJZqF/view?usp=sharing" rel="nofollow">Click to watch Final Application Demo</a><br>
+ * <p><a href="https://mediaspace.pace.edu/media/Final%20Product%20Demo/1_lnfw0msy" rel="nofollow">Click to watch Final Application Demo</a><br>
 
 
 ## Application Manuals
 ### Installation Manual
- * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Installation%20Manual.pdf" rel="nofollow">View Installation Manual as PDF</a><br>
+ * <p><a href="" rel="nofollow">View Installation Manual as PDF</a><br>
 
 ### User Manuals
  * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/User%20Manual.pdf" rel="nofollow">View User Manual as PDF</a>
