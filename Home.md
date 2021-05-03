@@ -105,16 +105,22 @@ Brandon Mercado
 * [Presentation video 8](https://mediaspace.pace.edu/media/Presentation%20Video%208/1_ritp9ec4)
 
 ## Sprint Burndown Charts & Completed stories/tasks  
-* [Sprint Burndown 5]()
-* [Sprint Burndown 6](https://drive.google.com/file/d/11LrHW2-nVlzrzJVpIk69x3N8XjS_hFqC/view?usp=sharing)
-* [Sprint Burndown 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation7.pptx)
-* [Sprint Burndown 8](https://drive.google.com/file/d/1mzlsh33edP5zLg2ik_4TYt9emPalkmic/view?usp=sharing)
+* [Sprint Burndown 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%205%20Burndown.xlsx%20-%20Sheet1.pdf)
+* [Sprint Burndown 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%206%20Burndown.xlsx%20-%20Sheet1.pdf)
+* [Sprint Burndown 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%207%20burndown.png)
+* [Sprint Burndown 8](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint-8%20burndown.png)
 
 ### Sprints & Retrospectives
 * [Sprint 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%205%20Report%20and%20Retrospective.pdf)
 * [Sprint 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%206%20Report%20and%20Retrospective.pdf)
 * [Sprint 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%207%20Report%20and%20Retrospectives.pdf)
 * [Sprint 8](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint8%20and%20Retrospective.pdf)
+
+### Sprint Demo
+* [Demo 5](https://mediaspace.pace.edu/media/Sprint%20Demo%205/1_wikb393f)
+* [Demo 6](https://mediaspace.pace.edu/media/Sprint%20Demo%206/1_nir636x8)
+* [Demo 7](https://mediaspace.pace.edu/edit/1_z7h3fsen)
+* [Demo 8](https://mediaspace.pace.edu/media/Sprint%20Demo%208/1_qd648avs)
 
 # Semester 1-CS691 Deliverables   
 ## Presentations Slides                          
@@ -126,14 +132,14 @@ Brandon Mercado
 ## Presentations Videos
 * [Presentation video 1](https://mediaspace.pace.edu/media/Presentation%20%20video%201/1_hrgp11ks)
 * [Presentation video 2](https://mediaspace.pace.edu/media/Presentation%20%20video%202/1_86svnxg7)
-* [Presentation video 3]()
+* [Presentation video 3](https://mediaspace.pace.edu/edit/1_3ir8gb3k)
 * [Presentation video 4](https://mediaspace.pace.edu/media/Presentation%20video%204/1_anfvwo3j)
 
 ## Sprint Burndown Charts & Completed stories/tasks 
-* [Sprint Burndown 1](https://drive.google.com/file/d/1zYDUgx5fxE-lx-uqyaWqQq9E91SmwCpK/view?usp=sharing)
-* [Sprint Burndown 2](https://drive.google.com/file/d/1acSX8IHSzkdGgwBEh2Q059qG7RZKHLP2/view?usp=sharing)
-* [Sprint Burndown 3](https://drive.google.com/file/d/1SA2fS3M731S41WSvBkq12_WKbkl8AIuL/view?usp=sharing)
-* [Sprint Burndown 4](https://drive.google.com/file/d/1TMrSNV-YpXFh0jnpqXhfWdHhZAAZmpKP/view?usp=sharing)   
+* [Sprint Burndown 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%201%20Burndown(Hours).pdf)
+* [Sprint Burndown 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%202%20Burndown(Hours).pdf)
+* [Sprint Burndown 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203%20Burndown(Hours).pdf)
+* [Sprint Burndown 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204%20Burndown.pdf)   
 
 ### Sprints & Retrospectives   
 * [Sprint 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint1.pdf)
@@ -141,28 +147,15 @@ Brandon Mercado
 * [Sprint 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203.pdf)
 * [Sprint 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204.pdf)                               
 
-# Additional Project Artifacts
+### Sprint Demo
+* [Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
-### Short Recording
-* [Project Demo 2](https://drive.google.com/file/d/1B1FN3YptyFToeprYkr8_oIjf9yvHcWF6/view?usp=sharing)
-* [Demo video1](https://drive.google.com/file/d/1XcTGqnkq2VMF4aqpHP7ozC8_zfcrfULQ/view?usp=sharing)
-* [Demo video2](https://drive.google.com/file/d/1CzBZRnLZH0uoIdfyei7Ib4QWmm2_aVix/view?usp=sharing)
+# Additional Project Artifacts
 
 ### Product Personas
 * [Persona 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Persona1.pdf)
 * [Persona 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Persona2.pdf)
 * [Persona 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Persona3.pdf)
-
-
-
-                                   
-
-
-        
-
-### Project Demo
-                                          Semester I
-* [Project Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
 ### User Stories and Acceptance Criteria
                                  
