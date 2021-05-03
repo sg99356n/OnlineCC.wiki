@@ -62,13 +62,13 @@ Brandon Mercado
 </hr>
 
 # Architecture and Design
-* <p><a href="https://drive.google.com/file/d/1b-0AvLZyelGWsZqXlGMbHnJ6H4a7Cm6m/view?usp=sharing" rel="nofollow">View System Design on AWS</a>
-* <p><a href="https://drive.google.com/file/d/1sY4KjBAckoPY1xtdraYsfjHatYIuSKNi/view?usp=sharing" rel="nofollow">View our System Design</a>
-* <p><a href="https://drive.google.com/file/d/17bwhMFCP6gqTKvYrffmn4dadppxsyxBe/view?usp=sharing" rel="nofollow">View our Sequence Diagram</a>
+* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/AWS%20Architecture.PNG" rel="nofollow">View System Design on AWS</a>
+* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/System%20Architecture.PNG" rel="nofollow">View our System Design</a>
+* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sequence%20Diagram.png" rel="nofollow">View our Sequence Diagram</a>
 
 # Final Application Artifacts
 ## Final Presentation 
- * <p><a href="https://drive.google.com/file/d/1ISA_AXqnRRnlnmMkYFFl0VulQG0o-JnT/view?usp=sharing" rel="nofollow">Click to watch Final Presentation</a><br>
+ * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presenatation8.pptx" rel="nofollow">Click to watch Final Presentation</a><br>
 
 
 ## Final Application Demo
@@ -102,7 +102,7 @@ Brandon Mercado
 ## Sprint Burndown Charts & Completed stories/tasks  
 * [Sprint Burndown 5](https://drive.google.com/file/d/1S1992Oo96Vwf1-AAXH3EWZiSKP6_otRj/view?usp=sharing)
 * [Sprint Burndown 6](https://drive.google.com/file/d/11LrHW2-nVlzrzJVpIk69x3N8XjS_hFqC/view?usp=sharing)
-* [Sprint Burndown 7](https://drive.google.com/file/d/1DRm99S2Rp0bcuACY4qogJqkUfCWMhSds/view?usp=sharing)
+* [Sprint Burndown 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation7.pptx)
 * [Sprint Burndown 8](https://drive.google.com/file/d/1mzlsh33edP5zLg2ik_4TYt9emPalkmic/view?usp=sharing)
 
 ### Sprints & Retrospectives
