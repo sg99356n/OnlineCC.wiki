@@ -85,10 +85,7 @@ Brandon Mercado
 
 
 ## Technical Paper
-<p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Technical%20Report.pdf">View Final Technical Paper as PDF</a><br>
-<a id="user-content-raw-url" href="https://drive.google.com/file/d/1H20mqTiwu0GXiFwgO14N2_4sLFTMy0rd/view?usp=sharing" rel="nofollow">Final Technical Paper as Word Document</a></p>
-<hr>
-<h2>
+<p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Technical%20Report.pdf">View Final Technical Paper as PDF</a>
 
 # Semester 2-CS692 Deliverables
 
@@ -120,7 +117,7 @@ Brandon Mercado
 ### Sprint Demo
 * [Demo 5](https://mediaspace.pace.edu/media/Sprint%20Demo%205/1_wikb393f)
 * [Demo 6](https://mediaspace.pace.edu/media/Sprint%20Demo%206/1_nir636x8)
-* [Demo 7](https://mediaspace.pace.edu/edit/1_z7h3fsen)
+* [Demo 7](https://mediaspace.pace.edu/media/Sprint7Demo.mp4/1_z7h3fsen)
 * [Demo 8](https://mediaspace.pace.edu/media/Sprint%20Demo%208/1_qd648avs)
 
 # Semester 1-CS691 Deliverables   
@@ -133,7 +130,7 @@ Brandon Mercado
 ### Presentations Videos
 * [Presentation video 1](https://mediaspace.pace.edu/media/Presentation%20%20video%201/1_hrgp11ks)
 * [Presentation video 2](https://mediaspace.pace.edu/media/Presentation%20%20video%202/1_86svnxg7)
-* [Presentation video 3](https://mediaspace.pace.edu/edit/1_3ir8gb3k)
+* [Presentation video 3](https://mediaspace.pace.edu/media/Presentaion3%20Video.mp4/1_3ir8gb3k)
 * [Presentation video 4](https://mediaspace.pace.edu/media/Presentation%20video%204/1_anfvwo3j)
 
 ### Sprint Burndown Charts 
@@ -147,9 +144,6 @@ Brandon Mercado
 * [Sprint 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%202.pdf)
 * [Sprint 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203.pdf)
 * [Sprint 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204.pdf)                               
-
-### Sprint Demo
-* [Semester1 Demo](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
 # Additional Project Artifacts
 
