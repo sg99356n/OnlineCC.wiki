@@ -143,7 +143,10 @@ Brandon Mercado
 * [Sprint 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint1.pdf)
 * [Sprint 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%202.pdf)
 * [Sprint 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203.pdf)
-* [Sprint 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204.pdf)                               
+* [Sprint 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204.pdf)  
+
+### Sprint Demo
+* [Product Demo](https://mediaspace.pace.edu/media/Product%20Demo%201/1_ocx1lzfi)                           
 
 # Additional Project Artifacts
 
