@@ -169,7 +169,7 @@ Brandon Mercado
 
 * [To see the code please visit the code section repository](https://github.com/sg99356n/OnlineCC)
 
-# Programming Languages, Scripts and Tools
+### Programming Languages, Scripts and Tools
 * AWS Cloud Platform
 * Python(Flask) (Middleware Business Logic)
 * HTML/CSS (Front-end)
@@ -178,7 +178,7 @@ Brandon Mercado
 * Git/GitHub
 * Rest API
 
-# Communication
+### Communication
 * Zoom 
 * Whatsapp 
 * Gmail
