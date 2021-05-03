@@ -169,14 +169,8 @@ Brandon Mercado
 * [User Stories and Acceptance Criteria](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/Final%20Additional%20Docs/UpdatedFinal%20User%20Stories%20and%20Acceptance%20criteria-min.pdf)
 
 ### Test Cases
-                                          Semester I
-* [Test Cases](https://drive.google.com/file/d/1dSk1BB6ZWsuat_wczo2qhbUuRbOJx5YC/view?usp=sharing)
-
-                                        Semester II
-* [Test Case 5](https://drive.google.com/file/d/1XlbNzp6oZAJAUKH2NAVz_ETJI9ZDmxJx/view?usp=sharing)
-* [Test Case 6](https://drive.google.com/file/d/1gDTk60KWLGRP7iDqbD9kDOyWlFwd4m7F/view?usp=sharing)
-* [Test Case 7](https://docs.google.com/spreadsheets/d/1R93q2GdYycWbij3dFl987CsVHeEdRrHrhP7F7zsqgeA/edit?usp=sharing)
-* [Test Case 8](https://drive.google.com/file/d/14If8i5MwFa8dY5zWnUi4TtKrAefKB8-h/view?usp=sharing)
+                                       
+* [Test Cases](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/Final%20Additional%20Docs/testcases-min.pdf)
 
 ### Source Code
 
