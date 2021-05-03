@@ -148,7 +148,7 @@ Brandon Mercado
 * [Sprint 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204.pdf)                               
 
 ### Sprint Demo
-* [Demo 1](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
+* [Semester1 Demo](https://drive.google.com/file/d/1-wAdDO3oqlgF2T3B_1ldJVb7Oby3XfLo/view?usp=sharing)
 
 # Additional Project Artifacts
 
