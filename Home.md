@@ -180,7 +180,7 @@ Brandon Mercado
 
 ### Source Code
 
-* [Source code](https://drive.google.com/drive/folders/1bHtTpsB_cqonQcy0j5fnbXa38-KTH2lj?usp=sharing)
+* [To see the code please visit the code section repository](https://github.com/sg99356n/OnlineCC)
 
 # Programming Languages, Scripts and Tools
 * AWS Cloud Platform
