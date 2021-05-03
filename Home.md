@@ -77,7 +77,7 @@ Brandon Mercado
 
 ## Application Manuals
 ### Installation Manual
- * <p><a href="" rel="nofollow">View Installation Manual as PDF</a><br>
+ * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/INSTALLATION%20MANUAL-min.pdf" rel="nofollow">View Installation Manual as PDF</a><br>
 
 ### User Manuals
  * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/User%20Manual.pdf" rel="nofollow">View User Manual as PDF</a>
