@@ -91,16 +91,23 @@ Brandon Mercado
 
 # Semester 2-CS692 Deliverables
 
-## Presentations
+## Presentations Slides
  
-* [Presentation 1](https://drive.google.com/file/d/13UELhJmnCxDdB8tw-jXwTOtobD0m07cn/view?usp=sharing)
-* [Presentation 2](https://drive.google.com/file/d/1YiXKqJm5_NNMKujUXgr_mazaLL-nATTn/view?usp=sharing)
-* [Presentation 3](https://drive.google.com/file/d/1_pQUwEjA29wp-73pU9ObwyxwZIO8RBse/view?usp=sharing)
-* [Presentation 4](https://drive.google.com/file/d/17MUyftT9WHRtxKQb0_c2N1B5FuI1YRyb/view?usp=sharing)
+* [Presentation 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation%205.pdf)
+* [Presentation 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation%206.pdf)
+* [Presentation 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation7.pdf)
+* [Presentation 8](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presenatation8.pdf)
+
+## Presentations Videos
+* [Presentation video 5](https://mediaspace.pace.edu/media/Presentation%20Video%205/1_bqcwcdmu)
+* [Presentation video 6](https://mediaspace.pace.edu/media/Presentation%20Video%206/1_80n3uvh6)
+* [Presentation video 7](https://mediaspace.pace.edu/media/Presentation%20Video%207/1_ilsspfpd)
+* [Presentation video 8](https://mediaspace.pace.edu/media/Presentation%20Video%208/1_ritp9ec4)
+
  
-    
+ 
 ## Sprint Burndown Charts & Completed stories/tasks  
-* [Sprint Burndown 5](https://mediaspace.pace.edu/media/Presentation%20Video%205/1_bqcwcdmu)
+* [Sprint Burndown 5]()
 * [Sprint Burndown 6](https://drive.google.com/file/d/11LrHW2-nVlzrzJVpIk69x3N8XjS_hFqC/view?usp=sharing)
 * [Sprint Burndown 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation7.pptx)
 * [Sprint Burndown 8](https://drive.google.com/file/d/1mzlsh33edP5zLg2ik_4TYt9emPalkmic/view?usp=sharing)
@@ -112,10 +119,17 @@ Brandon Mercado
 * [Sprint 8](https://drive.google.com/file/d/1qowUtOUFc6e8ikdJpC_OtBAV4PLABw-V/view?usp=sharing)
 
 # Semester 1-CS691 Deliverables   
-## Presentations                           
-* [Presentation 1](https://docs.google.com/presentation/d/1q4ViTHeQtvHRubjbvFNmmpi_g16eDaDq/edit#slide=id.p6)
-* [Presentation 2](https://docs.google.com/presentation/d/1hfJx4XMHo3BClxT2KnSebzimxSghZOQl/edit#slide=id.p1)
-* [Presentation 3](https://docs.google.com/presentation/d/1GrQx1azh2vdJ8hQCIq3Gzi66czhMrg5o/edit#slide=id.p1)
+## Presentations Slides                          
+* [Presentation 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation%201.pdf)
+* [Presentation 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation2.pdf)
+* [Presentation 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation3.pdf)
+* [Presentation 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation4.pdf)
+
+## Presentations Videos
+* [Presentation video 1](https://mediaspace.pace.edu/media/Presentation%20%20video%201/1_hrgp11ks)
+* [Presentation video 2](https://mediaspace.pace.edu/media/Presentation%20%20video%202/1_86svnxg7)
+* [Presentation video 3]()
+* [Presentation video 4](https://mediaspace.pace.edu/media/Presentation%20video%204/1_anfvwo3j)
 
 ## Sprint Burndown Charts & Completed stories/tasks 
 * [Sprint Burndown 1](https://drive.google.com/file/d/1zYDUgx5fxE-lx-uqyaWqQq9E91SmwCpK/view?usp=sharing)
