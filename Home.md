@@ -62,7 +62,7 @@ Brandon Mercado
 </hr>
 
 # Architecture and Design
-* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/AWS%20Architecture.PNG" rel="nofollow">View System Design on AWS</a>
+** <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/AWS%20Architecture.PNG" rel="nofollow">View System Design on AWS</a>
 * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/System%20Architecture.PNG" rel="nofollow">View our System Design</a>
 * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sequence%20Diagram.png" rel="nofollow">View our Sequence Diagram</a>
 
