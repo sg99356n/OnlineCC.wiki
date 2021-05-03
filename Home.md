@@ -94,7 +94,7 @@ Brandon Mercado
 * [Presentation 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation%205.pdf)
 * [Presentation 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation%206.pdf)
 * [Presentation 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation7.pdf)
-* [Presentation 8](https://drive.google.com/file/d/1qC_RDHV42Hh8OOh2Frp6IrzS1_HNp5XQ/view?usp=sharing)
+* [Presentation 8](https://drive.google.com/file/d/1EyNC4C0IK_5Z8oc2lGY6n7MHeSE_J9d8/view?usp=sharing)
 
 ### Presentations Videos
 * [Presentation video 5](https://mediaspace.pace.edu/media/Presentation%20Video%205/1_bqcwcdmu)
