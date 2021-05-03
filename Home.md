@@ -91,14 +91,14 @@ Brandon Mercado
 
 # Semester 2-CS692 Deliverables
 
-## Presentations Slides
+### Presentations Slides
  
 * [Presentation 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation%205.pdf)
 * [Presentation 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation%206.pdf)
 * [Presentation 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presentation7.pdf)
 * [Presentation 8](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Presenatation8.pdf)
 
-## Presentations Videos
+### Presentations Videos
 * [Presentation video 5](https://mediaspace.pace.edu/media/Presentation%20Video%205/1_bqcwcdmu)
 * [Presentation video 6](https://mediaspace.pace.edu/media/Presentation%20Video%206/1_80n3uvh6)
 * [Presentation video 7](https://mediaspace.pace.edu/media/Presentation%20Video%207/1_ilsspfpd)
@@ -123,19 +123,19 @@ Brandon Mercado
 * [Demo 8](https://mediaspace.pace.edu/media/Sprint%20Demo%208/1_qd648avs)
 
 # Semester 1-CS691 Deliverables   
-## Presentations Slides                          
+### Presentations Slides                          
 * [Presentation 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation%201.pdf)
 * [Presentation 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation2.pdf)
 * [Presentation 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation3.pdf)
 * [Presentation 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Presentation4.pdf)
 
-## Presentations Videos
+### Presentations Videos
 * [Presentation video 1](https://mediaspace.pace.edu/media/Presentation%20%20video%201/1_hrgp11ks)
 * [Presentation video 2](https://mediaspace.pace.edu/media/Presentation%20%20video%202/1_86svnxg7)
 * [Presentation video 3](https://mediaspace.pace.edu/edit/1_3ir8gb3k)
 * [Presentation video 4](https://mediaspace.pace.edu/media/Presentation%20video%204/1_anfvwo3j)
 
-## Sprint Burndown Charts 
+### Sprint Burndown Charts 
 * [Sprint Burndown 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%201%20Burndown(Hours).pdf)
 * [Sprint Burndown 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%202%20Burndown(Hours).pdf)
 * [Sprint Burndown 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203%20Burndown(Hours).pdf)
