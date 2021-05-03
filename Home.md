@@ -62,9 +62,9 @@ Brandon Mercado
 </hr>
 
 # Architecture and Design
-* <p><a href="https://drive.google.com/file/d/1XTomOfZ5XsH41lx4izGKM7r1ZfQRJ5RG/view?usp=sharing" rel="nofollow">View System Design on AWS</a>
+* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/AWS%20Architecture.PNG" rel="nofollow">View System Design on AWS</a>
 * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/System%20Architecture.PNG" rel="nofollow">View our System Design</a>
-* <p><a href="https://drive.google.com/file/d/1GG-tfHxzIbIg0TiBqQ7FMFXFBoJpgOZl/view?usp=sharing" rel="nofollow">View our Sequence Diagram</a>
+* <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sequence%20Diagram.png" rel="nofollow">View our Sequence Diagram</a>
 
 # Final Application Artifacts
 ## Final Presentation 
@@ -77,14 +77,14 @@ Brandon Mercado
 
 ## Application Manuals
 ### Installation Manual
- * <p><a href="https://drive.google.com/file/d/1haaItKE8165DmBFJhIm81MKhPkmOSNMt/view?usp=sharing" rel="nofollow">View Installation Manual as PDF</a><br>
+ * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Installation%20Manual.pdf" rel="nofollow">View Installation Manual as PDF</a><br>
 
 ### User Manuals
- * <p><a href="https://drive.google.com/file/d/11LQ4twRaaIc3ckFB8GWl3Xwb7IaT38mg/view?usp=sharing" rel="nofollow">View User Manual as PDF</a>
+ * <p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/User%20Manual.pdf" rel="nofollow">View User Manual as PDF</a>
 
 
 ## Technical Paper
-<p><a href="https://drive.google.com/file/d/1hA1rWCnhxrJiOoBxW5qZdGBZhF3k0vdI/view?usp=sharing">View Final Technical Paper as PDF</a><br>
+<p><a href="https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Technical%20Report.pdf">View Final Technical Paper as PDF</a><br>
 <a id="user-content-raw-url" href="https://drive.google.com/file/d/1H20mqTiwu0GXiFwgO14N2_4sLFTMy0rd/view?usp=sharing" rel="nofollow">Final Technical Paper as Word Document</a></p>
 <hr>
 <h2>
@@ -104,8 +104,6 @@ Brandon Mercado
 * [Presentation video 7](https://mediaspace.pace.edu/media/Presentation%20Video%207/1_ilsspfpd)
 * [Presentation video 8](https://mediaspace.pace.edu/media/Presentation%20Video%208/1_ritp9ec4)
 
- 
- 
 ## Sprint Burndown Charts & Completed stories/tasks  
 * [Sprint Burndown 5]()
 * [Sprint Burndown 6](https://drive.google.com/file/d/11LrHW2-nVlzrzJVpIk69x3N8XjS_hFqC/view?usp=sharing)
@@ -113,10 +111,10 @@ Brandon Mercado
 * [Sprint Burndown 8](https://drive.google.com/file/d/1mzlsh33edP5zLg2ik_4TYt9emPalkmic/view?usp=sharing)
 
 ### Sprints & Retrospectives
-* [Sprint 5](https://drive.google.com/file/d/1goP3cWEi0DVlMu1i_YbVG-gEncyUpISq/view?usp=sharing)
-* [Sprint 6](https://drive.google.com/file/d/1dp6Dc1ty1hw7InNfFFEUN1Sg0vCJ8SQJ/view?usp=sharing)
-* [Sprint 7](https://drive.google.com/file/d/1A06BJsQ-HwYAJwGHB3HBKHSceu7LwipZ/view?usp=sharing)
-* [Sprint 8](https://drive.google.com/file/d/1qowUtOUFc6e8ikdJpC_OtBAV4PLABw-V/view?usp=sharing)
+* [Sprint 5](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%205%20Report%20and%20Retrospective.pdf)
+* [Sprint 6](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%206%20Report%20and%20Retrospective.pdf)
+* [Sprint 7](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint%207%20Report%20and%20Retrospectives.pdf)
+* [Sprint 8](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Sprint8%20and%20Retrospective.pdf)
 
 # Semester 1-CS691 Deliverables   
 ## Presentations Slides                          
@@ -138,10 +136,10 @@ Brandon Mercado
 * [Sprint Burndown 4](https://drive.google.com/file/d/1TMrSNV-YpXFh0jnpqXhfWdHhZAAZmpKP/view?usp=sharing)   
 
 ### Sprints & Retrospectives   
-* [Sprint 1](https://drive.google.com/file/d/16ir34C7L5PYI5TsfE8EU2IQ_ouEs40Mk/view?usp=sharing)
-* [Sprint 2](https://drive.google.com/file/d/1_sRlYyk8tO4Uf4BoV8lmK6V3FaE34f2E/view?usp=sharing)
-* [Sprint 3](https://drive.google.com/file/d/16_pxy-unN37uaWORUxfcW50ODEdgES3J/view?usp=sharing)
-* [Sprint 4](https://drive.google.com/file/d/1AlrdaCNDOk7se6dlJcetlxAO0rCZxMd-/view?usp=sharing)                               
+* [Sprint 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint1.pdf)
+* [Sprint 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%202.pdf)
+* [Sprint 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%203.pdf)
+* [Sprint 4](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS691%20All%20Deliverables%201-4/Sprint%204.pdf)                               
 
 # Additional Project Artifacts
 
@@ -151,9 +149,9 @@ Brandon Mercado
 * [Demo video2](https://drive.google.com/file/d/1CzBZRnLZH0uoIdfyei7Ib4QWmm2_aVix/view?usp=sharing)
 
 ### Product Personas
-* [Persona 1](https://drive.google.com/file/d/1KGb06XyZ8yUub2d5_YtRX-8BYGo4lgjD/view?usp=sharing)
-* [Persona 2](https://drive.google.com/file/d/1uMiXhbsxHZJjrzOepjghUUmc_wLKPFTX/view?usp=sharing)
-* [Persona 3](https://drive.google.com/file/d/1C7Jw8lsI3XUo8h2IZx4r1ozixF-ertcp/view?usp=sharing)
+* [Persona 1](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Persona1.pdf)
+* [Persona 2](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Persona2.pdf)
+* [Persona 3](https://github.com/anchalsingh30/DebugEntity/blob/main/Project%20Docs/CS692%20All%20Deliverables%201-4/Persona3.pdf)
 
 
 
