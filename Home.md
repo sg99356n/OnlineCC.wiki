@@ -1,5 +1,5 @@
 # Welcome to Team Debug Entity's Project Wiki
-# OnlineCC - 2020 Capstone Project
+# OnlineCC - 2020-21 Capstone Project
  PACE UNIVERSITY GRADUATE PROGRAM -  NEW YORK
  
  SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
