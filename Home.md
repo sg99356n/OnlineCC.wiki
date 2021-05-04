@@ -1,6 +1,6 @@
 # Welcome to Team Debug Entity's Project Wiki
-# OnlineCC - 2020-21 Capstone Project
- PACE UNIVERSITY GRADUATE PROGRAM -  NEW YORK
+# OnlineCC - 2020-21 Capstone Project 
+ PACE UNIVERSITY GRADUATE PROGRAM - NEW YORK
  
  SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
@@ -9,7 +9,7 @@
 # Project Description 
                                   Welcome to Online Compiler Using Cloud Computing
 
-This project is developed under team of 6 people for two semesters, CS691 and CS692. Our team developed a web application which is an Online Compiler based on Cloud Computing. The idea for the Online Compiler came out of a need for a tool to give a successful use of the web-based interface to compilers for every student, working professionals, and people
+This project is developed under the team of 6 people for two semesters, CS691 and CS692. Our team developed a web application which is an Online Compiler based on Cloud Computing. The idea for the Online Compiler came out of a need for a tool to give a successful use of the web-based interface to compilers for every student, working professionals, and people
 collaborating in teams for a quick and accurate compilation of codes with the most demanding multiple coding languages support such as Java, Python, C/C+, and c#. This allows users to create, open, share and delete their source code. This application has features like save code over the web and download code for an authenticated users. 
 
 # Team Members
